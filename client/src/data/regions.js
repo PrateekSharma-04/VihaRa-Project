@@ -1,22 +1,31 @@
+import westernImage from "../assets/Images/regions/western-himachal.webp";
+import centralImage from "../assets/Images/regions/central-himachal.webp";
+import highImage from "../assets/Images/regions/high-himalaya.webp";
+import lowerImage from "../assets/Images/regions/lower-himachal.webp";
+
 export const regions = [
   {
     id: "western-himalaya",
     name: "Western Himalaya",
+    image: westernImage,
     districtIds: ["chamba", "kangra", "una", "hamirpur"],
   },
   {
     id: "central-himalaya",
     name: "Central Himalaya",
+    image: centralImage,
     districtIds: ["kullu", "mandi", "shimla"],
   },
   {
     id: "high-himalaya",
     name: "High Himalaya",
+    image: highImage,
     districtIds: ["lahaul-spiti", "kinnaur"],
   },
   {
     id: "lower-himalaya",
     name: "Lower Himalaya",
+    image: lowerImage,
     districtIds: ["solan", "sirmaur", "bilaspur"],
   },
 ];

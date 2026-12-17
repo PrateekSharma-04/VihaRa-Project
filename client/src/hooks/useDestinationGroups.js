@@ -16,6 +16,7 @@ const useDestinationGroups = () => {
   const regionGroups = (regions || []).map((region) => ({
     id: region.id,
     name: region.name,
+    image: region.image,
     districts: districtList.filter((district) => district.region === region.id),
   }));
 

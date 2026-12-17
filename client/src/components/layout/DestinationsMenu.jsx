@@ -99,6 +99,7 @@ const DestinationsMenu = ({ open, onOpenChange, textColor }) => {
             {/* Tab content */}
             <DestinationGroups
               groups={activeTab === "regions" ? regionGroups : landscapeGroups}
+              showImages={activeTab === "regions"}
             />
           </div>
         </div>
