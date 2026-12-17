@@ -5,14 +5,14 @@ import lowerImage from "../assets/Images/regions/lower-himachal.webp";
 
 export const regions = [
   {
-    id: "western-himalaya",
-    name: "Western Himalaya",
+    id: "western-himachal",
+    name: "Western Himachal",
     image: westernImage,
     districtIds: ["chamba", "kangra", "una", "hamirpur"],
   },
   {
-    id: "central-himalaya",
-    name: "Central Himalaya",
+    id: "central-himachal",
+    name: "Central Himachal",
     image: centralImage,
     districtIds: ["kullu", "mandi", "shimla"],
   },
@@ -23,8 +23,8 @@ export const regions = [
     districtIds: ["lahaul-spiti", "kinnaur"],
   },
   {
-    id: "lower-himalaya",
-    name: "Lower Himalaya",
+    id: "lower-himachal",
+    name: "Lower Himachal",
     image: lowerImage,
     districtIds: ["solan", "sirmaur", "bilaspur"],
   },

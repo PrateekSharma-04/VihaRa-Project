@@ -15,7 +15,7 @@ export const districts = [
   {
     id: "bilaspur",
     name: "Bilaspur",
-    region: "lower-himalaya",
+    region: "lower-himachal",
     landscapes: ["lower-hills"],
     tagline: "Lake landscapes and hill settlements",
     heroImage: null,
@@ -55,7 +55,7 @@ export const districts = [
   {
     id: "chamba",
     name: "Chamba",
-    region: "western-himalaya",
+    region: "western-himachal",
     landscapes: ["high-mountains", "valleys-forests"],
     tagline: "Ancient temples, tribal culture and Himalayan meadows",
     heroImage: chambaImage,
@@ -102,7 +102,7 @@ export const districts = [
   {
     id: "hamirpur",
     name: "Hamirpur",
-    region: "western-himalaya",
+    region: "western-himachal",
     landscapes: ["lower-hills"],
     tagline: "The cultural heartland of the lower hills",
     heroImage: null,
@@ -142,7 +142,7 @@ export const districts = [
   {
     id: "kangra",
     name: "Kangra",
-    region: "western-himalaya",
+    region: "western-himachal",
     landscapes: ["valleys-forests", "lower-hills"],
     tagline: "Tea gardens, old forts and Dharamshala",
     heroImage: kangraImage,
@@ -241,7 +241,7 @@ export const districts = [
   {
     id: "kullu",
     name: "Kullu",
-    region: "central-himalaya",
+    region: "central-himachal",
     landscapes: ["valleys-forests", "high-mountains"],
     tagline: "Valley of the gods, forests and village stays",
     heroImage: kulluImage,
@@ -335,7 +335,7 @@ export const districts = [
   {
     id: "mandi",
     name: "Mandi",
-    region: "central-himalaya",
+    region: "central-himachal",
     landscapes: ["valleys-forests"],
     tagline: "River temples and gateway to hidden villages",
     heroImage: null,
@@ -375,7 +375,7 @@ export const districts = [
   {
     id: "shimla",
     name: "Shimla",
-    region: "central-himalaya",
+    region: "central-himachal",
     landscapes: ["valleys-forests"],
     tagline: "Colonial charm, cedar forest and apple villages",
     heroImage: shimlaImage,
@@ -421,7 +421,7 @@ export const districts = [
   {
     id: "sirmaur",
     name: "Sirmaur",
-    region: "lower-himalaya",
+    region: "lower-himachal",
     landscapes: ["valleys-forests", "lower-hills"],
     tagline: "Peaceful countryside and old hill temples",
     heroImage: null,
@@ -461,7 +461,7 @@ export const districts = [
   {
     id: "solan",
     name: "Solan",
-    region: "lower-himalaya",
+    region: "lower-himachal",
     landscapes: ["lower-hills", "valleys-forests"],
     tagline: "Hill orchards, temples and easy day trips",
     heroImage: null,
@@ -501,7 +501,7 @@ export const districts = [
   {
     id: "una",
     name: "Una",
-    region: "western-himalaya",
+    region: "western-himachal",
     landscapes: ["lower-hills"],
     tagline: "The gateway district near the Punjab plains",
     heroImage: null,
