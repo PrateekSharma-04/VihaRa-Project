@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import malana from "../../assets/Images/malana-village.jpg";
 import kalpa from "../../assets/Images/kalpa-kinnaur.jpg";
@@ -90,9 +91,12 @@ const Hero = () => {
                   {slide.description}
                 </p>
 
-                <button className="mt-8 border border-white px-8 py-3 rounded-full hover:bg-white hover:text-black transition duration-300">
+                <Link
+                  to="/explore"
+                  className="mt-8 inline-block border border-white px-8 py-3 rounded-full hover:bg-white hover:text-black transition duration-300"
+                >
                   Explore →
-                </button>
+                </Link>
               </div>
             </div>
           </div>
@@ -104,6 +108,7 @@ const Hero = () => {
         {slides.map((_, index) => (
           <button
             key={index}
+            aria-label={`Go to slide ${index + 1}`}
             onClick={() => setCurrent(index)}
             className={`h-2 rounded-full transition-all duration-300 ${
               current === index ? "w-8 bg-white" : "w-3 bg-white/50"
@@ -115,12 +120,14 @@ const Hero = () => {
       {/* Arrow Controls (Bottom Right) */}
       <div className="absolute bottom-8 right-8 md:right-16 xl:right-24 flex gap-4 z-20">
         <button
+          aria-label="Previous slide"
           onClick={prevSlide}
           className="w-12 h-12 rounded-full border border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-300"
         >
           <ChevronLeft size={20} />
         </button>
         <button
+          aria-label="Next slide"
           onClick={nextSlide}
           className="w-12 h-12 rounded-full border border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-300"
         >

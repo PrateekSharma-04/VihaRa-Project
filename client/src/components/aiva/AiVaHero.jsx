@@ -1,8 +1,9 @@
+import { Link } from "react-router-dom";
 import "./aivaHero.scss";
 
 export default function AiVaHero() {
   return (
-    <section className="bg-[#F5F2EC] min-h-screen flex items-center pt-24">
+    <section className="bg-[#F5F2EC] min-h-screen flex items-center pt-24 overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-16 grid lg:grid-cols-2 gap-16 items-center">
         {/* LEFT CONTENT */}
         <div>
@@ -22,9 +23,12 @@ export default function AiVaHero() {
           </p>
 
           <div className="flex gap-6 mt-8">
-            <button className="bg-[#1F3D34] text-white px-8 py-4 rounded-xl hover:scale-105 transition">
+            <Link
+              to="/aiva/chat"
+              className="inline-block bg-[#1F3D34] text-white px-8 py-4 rounded-xl hover:scale-105 transition"
+            >
               Start with AiVa
-            </button>
+            </Link>
 
             <button
               onClick={() => {

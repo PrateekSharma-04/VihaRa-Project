@@ -1,101 +1,26 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import map from "../../assets/Images/himachal-map.png";
 import aiva from "../../assets/Images/AiVa-guidence.png";
-
-const regions = {
-  "Western Himachal": ["kangra", "chamba"],
-  "Central Himachal": ["kullu", "mandi"],
-  "High Himalaya": ["kinnaur", "spiti"],
-  "Lower Himachal": [
-    "shimla",
-    "solan",
-    "sirmaur",
-    "bilaspur",
-    "hamirpur",
-    "una",
-  ],
-};
-
-const districts = {
-  chamba: {
-    name: "Chamba",
-    desc: "Ancient temples, tribal culture, and Himalayan meadows.",
-    image: "https://images.unsplash.com/photo-1605649487212-47bdab064df7",
-    pos: "top-[18%] left-[32%]",
-  },
-  kangra: {
-    name: "Kangra",
-    desc: "Tea gardens and monasteries around Dharamshala.",
-    image: "https://images.unsplash.com/photo-1605640840605-14ac1855827b",
-    pos: "top-[40%] left-[36%]",
-  },
-  kullu: {
-    name: "Kullu",
-    desc: "Valley of gods with rivers and forests.",
-    image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074",
-    pos: "top-[55%] left-[38%]",
-  },
-  mandi: {
-    name: "Mandi",
-    desc: "Gateway to hidden Himalayan villages.",
-    image: "https://images.unsplash.com/photo-1609942072337",
-    pos: "top-[50%] left-[56%]",
-  },
-  kinnaur: {
-    name: "Kinnaur",
-    desc: "High-altitude villages, monasteries, and apple orchards.",
-    image: "https://images.unsplash.com/photo-1597756205043",
-    pos: "top-[34%] left-[70%]",
-  },
-  spiti: {
-    name: "Lahaul & Spiti",
-    desc: "Cold desert monasteries and dramatic landscapes.",
-    image: "https://images.unsplash.com/photo-1604514628550",
-    pos: "top-[16%] left-[55%]",
-  },
-  shimla: {
-    name: "Shimla",
-    desc: "Colonial charm in cedar forests.",
-    image: "https://images.unsplash.com/photo-1605649487212",
-    pos: "top-[64%] left-[66%]",
-  },
-  solan: {
-    name: "Solan",
-    desc: "Hills known for temples and orchards.",
-    image: "https://images.unsplash.com/photo-1605640840605",
-    pos: "top-[70%] left-[58%]",
-  },
-  sirmaur: {
-    name: "Sirmaur",
-    desc: "Peaceful Himalayan countryside.",
-    image: "https://images.unsplash.com/photo-1609942072337",
-    pos: "top-[80%] left-[66%]",
-  },
-  bilaspur: {
-    name: "Bilaspur",
-    desc: "Lake landscapes and hill settlements.",
-    image: "https://images.unsplash.com/photo-1604514628550",
-    pos: "top-[63%] left-[49%]",
-  },
-  hamirpur: {
-    name: "Hamirpur",
-    desc: "Cultural heartland of lower Himachal.",
-    image: "https://images.unsplash.com/photo-1582719471384",
-    pos: "top-[58%] left-[46%]",
-  },
-  una: {
-    name: "Una",
-    desc: "Gateway district near Punjab plains.",
-    image: "https://images.unsplash.com/photo-1605649487212",
-    pos: "top-[86%] left-[44%]",
-  },
-};
+import ImageWithFallback from "../common/ImageWithFallback";
+import useServiceData from "../../hooks/useServiceData";
+import {
+  getDistricts,
+  getRegions,
+  getMapPositions,
+} from "../../services/placesService";
 
 export default function ExploreHimachal() {
-  const [activeRegion, setActiveRegion] = useState("Western Himachal");
+  const [selectedRegion, setSelectedRegion] = useState(null);
   const [hovered, setHovered] = useState(null);
 
-  const activeDistricts = regions[activeRegion];
+  const { data: regions } = useServiceData(getRegions);
+  const { data: districtList } = useServiceData(getDistricts);
+  const { data: positions } = useServiceData(getMapPositions);
+
+  const regionList = regions || [];
+  const activeRegion = regionList.find((r) => r.id === selectedRegion) || regionList[0];
+  const activeDistricts = activeRegion ? activeRegion.districtIds : [];
 
   return (
     <section className="bg-[#F5F2EC] py-24">
@@ -119,18 +44,18 @@ export default function ExploreHimachal() {
 
             {/* ZONE FILTERS */}
             <div className="flex flex-wrap gap-4 mt-8">
-              {Object.keys(regions).map((region) => (
+              {regionList.map((region) => (
                 <button
-                  key={region}
-                  onClick={() => setActiveRegion(region)}
+                  key={region.id}
+                  onClick={() => setSelectedRegion(region.id)}
                   className={`px-6 py-3 rounded-full border transition
                     ${
-                      activeRegion === region
+                      activeRegion && activeRegion.id === region.id
                         ? "bg-[#1F3D34] text-white"
                         : "border-[#1F3D34] text-[#1F3D34]"
                     }`}
                 >
-                  {region}
+                  {region.name}
                 </button>
               ))}
             </div>
@@ -138,19 +63,29 @@ export default function ExploreHimachal() {
 
           {/* MAP */}
           <div className="relative bg-[#DDE3E1] rounded-3xl p-10 shadow-lg">
-            <img src={map} className="w-full object-contain" />
+            <img
+              src={map}
+              alt="Map of Himachal Pradesh districts"
+              loading="lazy"
+              className="w-full object-contain"
+            />
 
-            {Object.entries(districts).map(([key, d]) => {
-              const active = activeDistricts.includes(key);
+            {(districtList || []).map((d) => {
+              const active = activeDistricts.includes(d.id);
 
               return (
                 <div
-                  key={key}
-                  className={`absolute ${d.pos}`}
-                  onMouseEnter={() => active && setHovered(key)}
+                  key={d.id}
+                  className={`absolute ${(positions || {})[d.id] || ""}`}
+                  onMouseEnter={() => active && setHovered(d.id)}
                   onMouseLeave={() => setHovered(null)}
                 >
-                  <div
+                  <button
+                    type="button"
+                    aria-label={`${d.name} district`}
+                    disabled={!active}
+                    onFocus={() => active && setHovered(d.id)}
+                    onClick={() => active && setHovered(d.id)}
                     className={`w-4 h-4 rounded-full transition
                     ${
                       active
@@ -159,24 +94,34 @@ export default function ExploreHimachal() {
                     }`}
                   />
 
-                  {hovered === key && active && (
+                  {hovered === d.id && active && (
                     <div
-                      className="absolute top-6 left-6 w-64 bg-white rounded-2xl shadow-xl overflow-hidden"
-                      onMouseEnter={() => setHovered(key)}
+                      className="absolute top-6 left-6 z-10 w-64 bg-white rounded-2xl shadow-xl overflow-hidden"
+                      onMouseEnter={() => setHovered(d.id)}
                       onMouseLeave={() => setHovered(null)}
                     >
-                      <img src={d.image} className="h-36 w-full object-cover" />
+                      <ImageWithFallback
+                        src={d.heroImage}
+                        alt={d.name}
+                        name={d.name}
+                        width={256}
+                        height={144}
+                        className="h-36 w-full object-cover"
+                      />
 
                       <div className="p-4">
                         <h4 className="text-lg font-semibold text-[#1F3D34]">
                           {d.name}
                         </h4>
 
-                        <p className="text-sm text-gray-600 mt-1">{d.desc}</p>
+                        <p className="text-sm text-gray-600 mt-1">{d.tagline}</p>
 
-                        <button className="mt-3 bg-[#1F3D34] text-white px-4 py-2 rounded-full text-sm">
+                        <Link
+                          to={`/himachal/${d.id}`}
+                          className="mt-3 inline-block bg-[#1F3D34] text-white px-4 py-2 rounded-full text-sm"
+                        >
                           Explore →
-                        </button>
+                        </Link>
                       </div>
                     </div>
                   )}
@@ -206,9 +151,12 @@ export default function ExploreHimachal() {
 
             {/* BUTTON */}
             <div className="flex justify-center lg:justify-end">
-              <button className="bg-[#1F3D34] text-white px-8 py-4 rounded-full hover:bg-[#2f5f52] transition">
+              <Link
+                to="/aiva/chat"
+                className="bg-[#1F3D34] text-white px-8 py-4 rounded-full hover:bg-[#2f5f52] transition"
+              >
                 Discover with AiVa →
-              </button>
+              </Link>
             </div>
           </div>
         </div>

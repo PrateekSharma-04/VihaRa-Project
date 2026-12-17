@@ -1,0 +1,58 @@
+export const interests = [
+  {
+    id: "adventure",
+    name: "Adventure",
+    icon: "mountain",
+    description: "Treks, high passes, rivers and paragliding.",
+    districtIds: ["kullu", "lahaul-spiti", "kangra", "chamba", "kinnaur"],
+  },
+  {
+    id: "spiritual",
+    name: "Spiritual",
+    icon: "church",
+    description: "Temples, monasteries and pilgrimage sites.",
+    districtIds: ["lahaul-spiti", "chamba", "mandi", "bilaspur", "una", "kangra"],
+  },
+  {
+    id: "heritage",
+    name: "Heritage",
+    icon: "landmark",
+    description: "Old forts, colonial towns and temple architecture.",
+    districtIds: ["chamba", "shimla", "kangra", "mandi", "hamirpur"],
+  },
+  {
+    id: "nature-rural",
+    name: "Nature & Rural",
+    icon: "sprout",
+    description: "Villages, forests and slow travel.",
+    districtIds: ["kullu", "kinnaur", "shimla", "sirmaur", "chamba"],
+  },
+  {
+    id: "arts-culture",
+    name: "Arts & Culture",
+    icon: "palette",
+    description: "Handlooms, painting and living traditions.",
+    districtIds: ["kullu", "kinnaur", "chamba", "kangra"],
+  },
+  {
+    id: "festivals",
+    name: "Festivals",
+    icon: "party",
+    description: "Fairs and seasonal celebrations.",
+    districtIds: ["kullu", "mandi", "lahaul-spiti", "shimla"],
+  },
+  {
+    id: "wildlife",
+    name: "Wildlife",
+    icon: "trees",
+    description: "Wetlands, forests and birdwatching.",
+    districtIds: ["kullu", "kangra", "sirmaur", "chamba"],
+  },
+  {
+    id: "wellness",
+    name: "Wellness",
+    icon: "sparkles",
+    description: "Quiet stays, yoga and mountain air.",
+    districtIds: ["kangra", "solan", "shimla", "kullu"],
+  },
+];

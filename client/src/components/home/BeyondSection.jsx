@@ -69,6 +69,7 @@ const BeyondSection = () => {
       <div className="relative flex items-center justify-center h-[550px]">
         {/* Left Arrow */}
         <button
+          aria-label="Previous village"
           onClick={prev}
           className="absolute left-10 z-40 w-12 h-12 bg-white rounded-full shadow-md flex items-center justify-center"
         >
@@ -77,6 +78,7 @@ const BeyondSection = () => {
 
         {/* Right Arrow */}
         <button
+          aria-label="Next village"
           onClick={next}
           className="absolute right-10 z-40 w-12 h-12 bg-white rounded-full shadow-md flex items-center justify-center"
         >
@@ -138,6 +140,7 @@ const BeyondSection = () => {
         {villages.map((_, index) => (
           <button
             key={index}
+            aria-label={`Go to village ${index + 1}`}
             onClick={() => setCurrent(index)}
             className={`h-2 rounded-full transition-all duration-300 ${
               index === current ? "w-8 bg-[#1F3D34]" : "w-3 bg-gray-400"

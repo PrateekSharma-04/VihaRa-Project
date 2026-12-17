@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import aiVaImage from "../../assets/Images/AiVa-guidence.png";
 import { CheckCircle, MapPin, Compass } from "lucide-react";
 
@@ -22,9 +23,12 @@ const AiVaSection = () => {
             A travel companion designed to help you uncover Himachal's hidden villages your way.
           </p>
 
-          <button className="mt-8 bg-[#1F3D34] text-white px-8 py-4 rounded-full flex items-center gap-2 hover:bg-[#163028] transition duration-300">
+          <Link
+            to="/aiva/chat"
+            className="mt-8 bg-[#1F3D34] text-white px-8 py-4 rounded-full inline-flex items-center gap-2 hover:bg-[#163028] transition duration-300"
+          >
             Explore with AiVa →
-          </button>
+          </Link>
         </div>
 
         {/* Right Image */}

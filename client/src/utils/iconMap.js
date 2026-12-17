@@ -1,0 +1,38 @@
+import {
+  Bus,
+  Church,
+  CloudSun,
+  FileText,
+  House,
+  Info,
+  Landmark,
+  Mountain,
+  Package,
+  Palette,
+  PartyPopper,
+  Phone,
+  Sparkles,
+  Sprout,
+  Tag,
+  Trees,
+} from "lucide-react";
+
+// Data files store icon names as strings; this maps them to components
+export const iconMap = {
+  bus: Bus,
+  church: Church,
+  "cloud-sun": CloudSun,
+  "file-text": FileText,
+  home: House,
+  info: Info,
+  landmark: Landmark,
+  mountain: Mountain,
+  package: Package,
+  palette: Palette,
+  party: PartyPopper,
+  phone: Phone,
+  sparkles: Sparkles,
+  sprout: Sprout,
+  tag: Tag,
+  trees: Trees,
+};

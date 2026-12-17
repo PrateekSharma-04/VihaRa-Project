@@ -1,12 +1,21 @@
-const StoryCard = ({ image, category, title, description }) => {
+import { Link } from "react-router-dom";
+import ImageWithFallback from "../common/ImageWithFallback";
+
+const StoryCard = ({ to, image, category, title, description }) => {
   return (
-    <div className="bg-white rounded-2xl shadow-sm overflow-hidden flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-2 hover:shadow-xl">
+    <Link
+      to={to}
+      className="group bg-white rounded-2xl shadow-sm overflow-hidden flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-2 hover:shadow-xl"
+    >
       {/* Image */}
       <div className="h-[220px] overflow-hidden">
-        <img
+        <ImageWithFallback
           src={image}
           alt={title}
-          className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-110"
+          name={category}
+          width={400}
+          height={220}
+          className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
         />
       </div>
 
@@ -27,15 +36,15 @@ const StoryCard = ({ image, category, title, description }) => {
           {description}
         </p>
 
-        {/* Read More Button */}
-        <button className="mt-6 flex items-center text-[#1F3D34] font-medium cursor-pointer transition-colors duration-300 hover:text-[#2f5f52] group">
+        {/* Read More */}
+        <span className="mt-6 flex items-center text-[#1F3D34] font-medium transition-colors duration-300 group-hover:text-[#2f5f52]">
           Read More
-          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+          <span aria-hidden="true" className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
             →
           </span>
-        </button>
+        </span>
       </div>
-    </div>
+    </Link>
   );
 };
 

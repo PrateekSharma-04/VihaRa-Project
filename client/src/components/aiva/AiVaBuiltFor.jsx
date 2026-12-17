@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Check } from "lucide-react";
 
 export default function AiVaBuiltFor() {
@@ -44,9 +45,12 @@ export default function AiVaBuiltFor() {
 
         {/* CTA Button */}
         <div className="flex justify-center mt-16">
-          <button className="bg-[#E57A1F] text-white px-10 py-4 rounded-xl text-lg font-medium hover:opacity-90 transition">
+          <Link
+            to="/aiva/chat"
+            className="bg-[#E57A1F] text-white px-10 py-4 rounded-xl text-lg font-medium hover:opacity-90 transition"
+          >
             Start Your Journey with AiVa
-          </button>
+          </Link>
         </div>
 
       </div>

@@ -6,6 +6,12 @@ import AiVaBuiltFor from "../components/aiva/AiVaBuiltFor";
 const AiVa = () => {
   return (
     <>
+      <title>Meet AiVa | VihaRa</title>
+      <meta
+        name="description"
+        content="AiVa is your intelligent travel companion for discovering Himachal Pradesh."
+      />
+
       <AiVaHero />
       <AiVaWorks />
       <AiVaRename />

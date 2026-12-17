@@ -1,5 +1,15 @@
+import { Link } from "react-router-dom";
 import logo from "../../assets/Images/Vihara main logo.png";
 import { Instagram, Twitter, Facebook, Linkedin } from "lucide-react";
+import ComingSoon from "../common/ComingSoon";
+import { footerColumns, socialLinks } from "../../data/footerLinks";
+
+const socialIcons = {
+  instagram: Instagram,
+  twitter: Twitter,
+  facebook: Facebook,
+  linkedin: Linkedin,
+};
 
 const Footer = () => {
   return (
@@ -29,65 +39,67 @@ const Footer = () => {
             {/* SOCIAL ICONS */}
             <div className="flex gap-4 mt-6">
 
-              <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white hover:scale-105 transition cursor-pointer">
-                <Instagram size={18} />
-              </div>
+              {socialLinks.map((social) => {
+                const Icon = socialIcons[social.icon];
+                const iconClasses =
+                  "w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white";
 
-              <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white hover:scale-105 transition cursor-pointer">
-                <Twitter size={18} />
-              </div>
+                // Real account
+                if (social.href) {
+                  return (
+                    <a
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={social.label}
+                      className={`${iconClasses} hover:scale-105 transition`}
+                    >
+                      <Icon size={18} />
+                    </a>
+                  );
+                }
 
-              <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white hover:scale-105 transition cursor-pointer">
-                <Facebook size={18} />
-              </div>
-
-              <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white hover:scale-105 transition cursor-pointer">
-                <Linkedin size={18} />
-              </div>
+                // Not available yet
+                return (
+                  <button
+                    key={social.label}
+                    type="button"
+                    disabled
+                    title="Coming soon"
+                    aria-label={`${social.label} (coming soon)`}
+                    className={`${iconClasses} opacity-60 cursor-not-allowed`}
+                  >
+                    <Icon size={18} />
+                  </button>
+                );
+              })}
 
             </div>
           </div>
 
-          {/* EXPLORE */}
-          <div>
-            <h4 className="text-[#1F3D34] font-semibold mb-6 tracking-wide">
-              EXPLORE
-            </h4>
+          {/* LINK COLUMNS */}
+          {footerColumns.map((column) => (
+            <div key={column.title}>
+              <h4 className="text-[#1F3D34] font-semibold mb-6 tracking-wide">
+                {column.title}
+              </h4>
 
-            <ul className="space-y-4 text-gray-600">
-              <li className="hover:text-[#1F3D34] cursor-pointer">AI Guide</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Smart Map</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Destinations</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Stories</li>
-            </ul>
-          </div>
-
-          {/* ABOUT */}
-          <div>
-            <h4 className="text-[#1F3D34] font-semibold mb-6 tracking-wide">
-              ABOUT
-            </h4>
-
-            <ul className="space-y-4 text-gray-600">
-              <li className="hover:text-[#1F3D34] cursor-pointer">Sustainability</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Rural Tourism</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Safety</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Contact</li>
-            </ul>
-          </div>
-
-          {/* LEGAL */}
-          <div>
-            <h4 className="text-[#1F3D34] font-semibold mb-6 tracking-wide">
-              LEGAL
-            </h4>
-
-            <ul className="space-y-4 text-gray-600">
-              <li className="hover:text-[#1F3D34] cursor-pointer">Privacy Policy</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Terms of Service</li>
-              <li className="hover:text-[#1F3D34] cursor-pointer">Cookie Policy</li>
-            </ul>
-          </div>
+              <ul className="space-y-4 text-gray-600">
+                {column.links.map((link) => (
+                  <li key={link.label}>
+                    {link.to ? (
+                      <Link to={link.to} className="hover:text-[#1F3D34]">
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <ComingSoon>{link.label}</ComingSoon>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
 
         </div>
 

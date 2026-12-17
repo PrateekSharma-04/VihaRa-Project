@@ -1,7 +1,16 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
+import useAiVaName from "../../hooks/useAiVaName";
 
 export default function AiVaRename() {
-  const [name, setName] = useState("");
+  const { name, setName, defaultName, maxLength } = useAiVaName();
+  const [value, setValue] = useState(name === defaultName ? "" : name);
+  const [savedName, setSavedName] = useState(null);
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    setSavedName(setName(value));
+  };
 
   return (
     <section id="rename-guide" className="bg-[#F5F2EC] py-28">
@@ -18,34 +27,49 @@ export default function AiVaRename() {
         </p>
 
         {/* Card */}
-        <div className="bg-white rounded-2xl shadow-sm mt-12 p-10">
+        <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-sm mt-12 p-10">
 
-          <p className="text-[#1F3D34] mb-4">
+          <label htmlFor="aiva-name" className="block text-[#1F3D34] mb-4">
             What would you like to call your guide?
-          </p>
+          </label>
 
           {/* Input */}
           <input
+            id="aiva-name"
             type="text"
+            maxLength={maxLength}
             placeholder="Enter a name..."
-            value={name}
-            onChange={(e) => setName(e.target.value)}
+            value={value}
+            onChange={(e) => setValue(e.target.value)}
             className="w-full border border-[#1F3D34] rounded-xl px-6 py-4 text-lg outline-none"
           />
 
           {/* Button */}
           <button
-            className="w-full mt-6 bg-[#8C988F] text-white py-4 rounded-xl text-lg font-medium"
+            type="submit"
+            className="w-full mt-6 bg-brand hover:bg-brand-dark text-white py-4 rounded-xl text-lg font-medium transition"
           >
             Save Name
           </button>
 
-          {/* Note */}
-          <p className="text-center text-gray-400 text-sm mt-6">
-            You can change your guide's name anytime in settings.
+          {/* Saved message */}
+          <p role="status" className="text-center text-brand mt-4 min-h-6">
+            {savedName && (
+              <>
+                Saved. Your guide is now {savedName}.{" "}
+                <Link to="/aiva/chat" className="underline">
+                  Start chatting
+                </Link>
+              </>
+            )}
           </p>
 
-        </div>
+          {/* Note */}
+          <p className="text-center text-gray-400 text-sm mt-2">
+            You can change your guide's name anytime on this page.
+          </p>
+
+        </form>
 
       </div>
 
