@@ -1,4 +1,4 @@
-import idea from "../../assets/Images/VihaRa-Idea.png";
+import idea from "../../assets/Images/vihara-idea.webp";
 
 const Purpose = () => {
   return (
@@ -17,6 +17,10 @@ const Purpose = () => {
           <img
             src={idea}
             alt="Himachal village"
+            width={360}
+            height={420}
+            loading="lazy"
+            decoding="async"
             className="w-[360px] h-[420px] object-cover rounded-2xl"
           />
         </div>

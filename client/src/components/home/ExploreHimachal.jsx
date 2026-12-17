@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import map from "../../assets/Images/himachal-map.png";
-import aiva from "../../assets/Images/AiVa-guidence.png";
+import map from "../../assets/Images/himachal-map.webp";
+import aiva from "../../assets/Images/aiva-guidence.webp";
 import ImageWithFallback from "../common/ImageWithFallback";
 import useServiceData from "../../hooks/useServiceData";
 import {
@@ -66,8 +66,11 @@ export default function ExploreHimachal() {
             <img
               src={map}
               alt="Map of Himachal Pradesh districts"
+              width={1200}
+              height={800}
               loading="lazy"
-              className="w-full object-contain"
+              decoding="async"
+              className="w-full h-auto object-contain"
             />
 
             {(districtList || []).map((d) => {
@@ -136,7 +139,15 @@ export default function ExploreHimachal() {
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
             {/* LEFT CONTENT */}
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
-              <img src={aiva} className="w-20 sm:w-24" alt="AiVa Guide" />
+              <img
+                src={aiva}
+                className="w-20 sm:w-24"
+                alt="AiVa Guide"
+                width={800}
+                height={533}
+                loading="lazy"
+                decoding="async"
+              />
 
               <div>
                 <h3 className="text-2xl sm:text-3xl font-serif text-[#1F3D34]">

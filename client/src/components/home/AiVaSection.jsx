@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import aiVaImage from "../../assets/Images/AiVa-guidence.png";
+import aiVaImage from "../../assets/Images/aiva-guidence.webp";
 import { CheckCircle, MapPin, Compass } from "lucide-react";
 
 const AiVaSection = () => {
@@ -36,6 +36,10 @@ const AiVaSection = () => {
           <img
             src={aiVaImage}
             alt="AiVa Guidance"
+            width={800}
+            height={533}
+            loading="lazy"
+            decoding="async"
             className="w-[500px] md:w-[600px] object-contain"
           />
         </div>

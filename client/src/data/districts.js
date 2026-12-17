@@ -1,13 +1,13 @@
-import chambaImage from "../assets/Images/churah-valley.jpg";
-import kangraImage from "../assets/Images/rajgundha-valley.jpg";
-import kinnaurImage from "../assets/Images/kalpa-kinnaur.jpg";
-import nakoImage from "../assets/Images/nako-village.jpg";
-import kulluImage from "../assets/Images/jibhi-tirthan.jpg";
-import malanaImage from "../assets/Images/malana-village.jpg";
-import gushainiImage from "../assets/Images/gada-gushaini.jpg";
-import spitiImage from "../assets/Images/komic-village.jpg";
-import shimlaImage from "../assets/Images/thanedar-valley.jpg";
-import kotkhaiImage from "../assets/Images/kotkhai-village.jpg";
+import chambaImage from "../assets/Images/churah-valley.webp";
+import kangraImage from "../assets/Images/rajgundha-valley.webp";
+import kinnaurImage from "../assets/Images/kalpa-kinnaur.webp";
+import nakoImage from "../assets/Images/nako-village.webp";
+import kulluImage from "../assets/Images/jibhi-tirthan.webp";
+import malanaImage from "../assets/Images/malana-village.webp";
+import gushainiImage from "../assets/Images/gada-gushaini.webp";
+import spitiImage from "../assets/Images/komic-village.webp";
+import shimlaImage from "../assets/Images/thanedar-valley.webp";
+import kotkhaiImage from "../assets/Images/kotkhai-village.webp";
 
 const bestSeasons = "March to June, September to November";
 

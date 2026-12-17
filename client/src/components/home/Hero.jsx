@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import malana from "../../assets/Images/malana-village.jpg";
-import kalpa from "../../assets/Images/kalpa-kinnaur.jpg";
-import jibhi from "../../assets/Images/jibhi-tirthan.jpg";
-import nako from "../../assets/Images/nako-village.jpg";
-import thanedar from "../../assets/Images/thanedar-valley.jpg";
+import malana from "../../assets/Images/malana-village.webp";
+import kalpa from "../../assets/Images/kalpa-kinnaur.webp";
+import jibhi from "../../assets/Images/jibhi-tirthan.webp";
+import nako from "../../assets/Images/nako-village.webp";
+import thanedar from "../../assets/Images/thanedar-valley.webp";
 
 const slides = [
   {
@@ -74,6 +74,9 @@ const Hero = () => {
             <img
               src={slide.image}
               alt={slide.title}
+              width={1920}
+              height={1280}
+              decoding="async"
               className="absolute inset-0 w-full h-full object-cover"
               loading={index === 0 ? "eager" : "lazy"}
             />

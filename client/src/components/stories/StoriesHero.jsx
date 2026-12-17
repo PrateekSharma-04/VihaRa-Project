@@ -1,4 +1,4 @@
-import heroImage from "../../assets/Images/stories-hero.jpg";
+import heroImage from "../../assets/Images/stories-hero.webp";
 
 const StoriesHero = () => {
   return (
@@ -8,6 +8,8 @@ const StoriesHero = () => {
       <img
         src={heroImage}
         alt="Stories from Himachal"
+        width={1260}
+        height={945}
         className="absolute inset-0 w-full h-full object-cover"
       />
 

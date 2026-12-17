@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Search, User, Menu, X } from "lucide-react";
-import logo from "../../assets/Images/Vihara main logo.png";
+import logo from "../../assets/Images/vihara-main-logo.webp";
 import DestinationsMenu from "./DestinationsMenu";
 import MobileMenu from "./MobileMenu";
 
@@ -51,7 +51,13 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" aria-label="VihaRa home">
-            <img src={logo} alt="Vihara Logo" className="h-10 md:h-15 w-auto" />
+            <img
+              src={logo}
+              alt="Vihara Logo"
+              width={400}
+              height={217}
+              className="h-10 md:h-15 w-auto"
+            />
           </Link>
 
           {/* Desktop Nav Links */}

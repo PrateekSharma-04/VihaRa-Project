@@ -1,7 +1,7 @@
-import malanaImage from "../assets/Images/malana-village.jpg";
-import spitiImage from "../assets/Images/komic-village.jpg";
-import kinnaurImage from "../assets/Images/kalpa-kinnaur.jpg";
-import kulluImage from "../assets/Images/jibhi-tirthan.jpg";
+import malanaImage from "../assets/Images/malana-village.webp";
+import spitiImage from "../assets/Images/komic-village.webp";
+import kinnaurImage from "../assets/Images/kalpa-kinnaur.webp";
+import kulluImage from "../assets/Images/jibhi-tirthan.webp";
 
 const author = "VihaRa Editorial";
 

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../../assets/Images/Vihara main logo.png";
+import logo from "../../assets/Images/vihara-main-logo.webp";
 import { Instagram, Twitter, Facebook, Linkedin } from "lucide-react";
 import ComingSoon from "../common/ComingSoon";
 import { footerColumns, socialLinks } from "../../data/footerLinks";
@@ -28,7 +28,11 @@ const Footer = () => {
             <img
               src={logo}
               alt="Vihara Logo"
-              className="h-12 mb-6"
+              width={400}
+              height={217}
+              loading="lazy"
+              decoding="async"
+              className="h-12 w-auto mb-6"
             />
 
             <p className="text-gray-600 leading-relaxed max-w-sm">

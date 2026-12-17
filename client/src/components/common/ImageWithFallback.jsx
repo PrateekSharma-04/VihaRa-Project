@@ -33,6 +33,7 @@ const ImageWithFallback = ({
       width={width}
       height={height}
       loading={loading}
+      decoding="async"
       onError={() => setFailedSrc(src)}
       className={className}
     />

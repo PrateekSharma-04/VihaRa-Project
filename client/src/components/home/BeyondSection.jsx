@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import gadaGushaini from "../../assets/Images/gada-gushaini.jpg";
-import churahValley from "../../assets/Images/churah-valley.jpg";
-import komicVillage from "../../assets/Images/komic-village.jpg";
-import rajgundhaValley from "../../assets/Images/rajgundha-valley.jpg";
-import kotkhaiVillage from "../../assets/Images/kotkhai-village.jpg";
+import gadaGushaini from "../../assets/Images/gada-gushaini.webp";
+import churahValley from "../../assets/Images/churah-valley.webp";
+import komicVillage from "../../assets/Images/komic-village.webp";
+import rajgundhaValley from "../../assets/Images/rajgundha-valley.webp";
+import kotkhaiVillage from "../../assets/Images/kotkhai-village.webp";
 
 const villages = [
   {
@@ -117,6 +117,8 @@ const BeyondSection = () => {
               <img
                 src={item.image}
                 alt={item.title}
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover"
               />
 
