@@ -22,12 +22,12 @@ const StoryCard = ({ to, image, category, title, description }) => {
       {/* Content */}
       <div className="p-6 flex flex-col flex-grow">
         {/* Category */}
-        <span className="text-xs font-semibold tracking-wide uppercase bg-[#E6E2D8] text-[#1F3D34] px-3 py-1 rounded-full w-fit mb-3">
+        <span className="text-xs font-semibold tracking-wide uppercase bg-sand text-brand px-3 py-1 rounded-full w-fit mb-3">
           {category}
         </span>
 
         {/* Title */}
-        <h3 className="text-xl font-semibold text-[#1F3D34] mb-3 leading-snug">
+        <h3 className="text-xl font-semibold text-brand mb-3 leading-snug">
           {title}
         </h3>
 
@@ -37,7 +37,7 @@ const StoryCard = ({ to, image, category, title, description }) => {
         </p>
 
         {/* Read More */}
-        <span className="mt-6 flex items-center text-[#1F3D34] font-medium transition-colors duration-300 group-hover:text-[#2f5f52]">
+        <span className="mt-6 flex items-center text-brand font-medium transition-colors duration-300 group-hover:text-accent">
           Read More
           <span aria-hidden="true" className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
             →

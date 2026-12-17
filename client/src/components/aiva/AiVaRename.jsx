@@ -13,12 +13,12 @@ export default function AiVaRename() {
   };
 
   return (
-    <section id="rename-guide" className="bg-[#F5F2EC] py-28">
+    <section id="rename-guide" className="bg-cream py-28">
 
       <div className="max-w-3xl mx-auto px-6">
 
         {/* Heading */}
-        <h2 className="text-center text-5xl font-serif text-[#1F3D34]">
+        <h2 className="text-center text-5xl font-serif text-brand">
           Make It Personal
         </h2>
 
@@ -29,7 +29,7 @@ export default function AiVaRename() {
         {/* Card */}
         <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-sm mt-12 p-10">
 
-          <label htmlFor="aiva-name" className="block text-[#1F3D34] mb-4">
+          <label htmlFor="aiva-name" className="block text-brand mb-4">
             What would you like to call your guide?
           </label>
 
@@ -41,7 +41,7 @@ export default function AiVaRename() {
             placeholder="Enter a name..."
             value={value}
             onChange={(e) => setValue(e.target.value)}
-            className="w-full border border-[#1F3D34] rounded-xl px-6 py-4 text-lg outline-none"
+            className="w-full border border-brand rounded-xl px-6 py-4 text-lg outline-none"
           />
 
           {/* Button */}

@@ -2,16 +2,16 @@ import idea from "../../assets/Images/vihara-idea.webp";
 
 const Purpose = () => {
   return (
-    <section className="bg-[#F5F2EC] py-24">
+    <section className="bg-cream py-24">
       {/* Section Title */}
       <div className="text-center mb-16">
-        <h2 className="text-5xl md:text-6xl font-serif text-[#1F3D34]">
+        <h2 className="text-5xl md:text-6xl font-serif text-brand">
           The Idea That Sparked VihaRa
         </h2>
       </div>
 
       {/* Card Container */}
-      <div className="max-w-6xl mx-auto bg-[#F7F5F0] rounded-3xl shadow-sm px-12 py-16 flex flex-col lg:flex-row items-center gap-16">
+      <div className="max-w-6xl mx-auto bg-cream rounded-3xl shadow-sm px-12 py-16 flex flex-col lg:flex-row items-center gap-16">
         {/* Image */}
         <div className="flex-shrink-0">
           <img
@@ -27,7 +27,7 @@ const Purpose = () => {
 
         {/* Content */}
         <div className="max-w-xl">
-          <h3 className="text-3xl md:text-4xl font-serif text-[#1F3D34] leading-snug">
+          <h3 className="text-3xl md:text-4xl font-serif text-brand leading-snug">
             At VihaRa, we believe the future of travel lies in rediscovering the
             past.
           </h3>

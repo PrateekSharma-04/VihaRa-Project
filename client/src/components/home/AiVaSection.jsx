@@ -4,7 +4,7 @@ import { CheckCircle, MapPin, Compass } from "lucide-react";
 
 const AiVaSection = () => {
   return (
-    <section className="bg-[#F5F2EC] py-24">
+    <section className="bg-cream py-24">
 
       {/* Top Section */}
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 flex flex-col lg:flex-row items-center justify-between gap-12">
@@ -15,7 +15,7 @@ const AiVaSection = () => {
             AI-Powered Exploration
           </span>
 
-          <h2 className="text-5xl md:text-6xl font-serif text-[#1F3D34] leading-tight">
+          <h2 className="text-5xl md:text-6xl font-serif text-brand leading-tight">
             Meet AiVa
           </h2>
 
@@ -25,7 +25,7 @@ const AiVaSection = () => {
 
           <Link
             to="/aiva/chat"
-            className="mt-8 bg-[#1F3D34] text-white px-8 py-4 rounded-full inline-flex items-center gap-2 hover:bg-[#163028] transition duration-300"
+            className="mt-8 bg-brand text-white px-8 py-4 rounded-full inline-flex items-center gap-2 hover:bg-brand-dark transition duration-300"
           >
             Explore with AiVa →
           </Link>
@@ -52,9 +52,9 @@ const AiVaSection = () => {
         {/* Card 1 */}
         <div className="bg-white rounded-2xl p-8 shadow-md">
           <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center mb-6">
-            <CheckCircle className="text-[#1F3D34]" size={24} />
+            <CheckCircle className="text-brand" size={24} />
           </div>
-          <h3 className="text-xl font-semibold text-[#1F3D34] mb-4">
+          <h3 className="text-xl font-semibold text-brand mb-4">
             Understands Your Preferences
           </h3>
           <p className="text-gray-600 leading-relaxed">
@@ -65,9 +65,9 @@ const AiVaSection = () => {
         {/* Card 2 */}
         <div className="bg-white rounded-2xl p-8 shadow-md">
           <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center mb-6">
-            <MapPin className="text-[#1F3D34]" size={24} />
+            <MapPin className="text-brand" size={24} />
           </div>
-          <h3 className="text-xl font-semibold text-[#1F3D34] mb-4">
+          <h3 className="text-xl font-semibold text-brand mb-4">
             Finds Hidden Himalayan Gems
           </h3>
           <p className="text-gray-600 leading-relaxed">
@@ -78,9 +78,9 @@ const AiVaSection = () => {
         {/* Card 3 */}
         <div className="bg-white rounded-2xl p-8 shadow-md">
           <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center mb-6">
-            <Compass className="text-[#1F3D34]" size={24} />
+            <Compass className="text-brand" size={24} />
           </div>
-          <h3 className="text-xl font-semibold text-[#1F3D34] mb-4">
+          <h3 className="text-xl font-semibold text-brand mb-4">
             Supports You On the Go
           </h3>
           <p className="text-gray-600 leading-relaxed">

@@ -3,13 +3,13 @@ import "./aivaHero.scss";
 
 export default function AiVaHero() {
   return (
-    <section className="bg-[#F5F2EC] min-h-screen flex items-center pt-24 overflow-x-hidden">
+    <section className="bg-cream min-h-screen flex items-center pt-24 overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-16 grid lg:grid-cols-2 gap-16 items-center">
         {/* LEFT CONTENT */}
         <div>
-          <h1 className="text-7xl font-serif text-[#1F3D34]">AiVa</h1>
+          <h1 className="text-7xl font-serif text-brand">AiVa</h1>
 
-          <h2 className="mt-4 text-3xl font-serif text-[#1F3D34]">
+          <h2 className="mt-4 text-3xl font-serif text-brand">
             Where Intelligence Meets Exploration
           </h2>
 
@@ -25,7 +25,7 @@ export default function AiVaHero() {
           <div className="flex gap-6 mt-8">
             <Link
               to="/aiva/chat"
-              className="inline-block bg-[#1F3D34] text-white px-8 py-4 rounded-xl hover:scale-105 transition"
+              className="inline-block bg-brand text-white px-8 py-4 rounded-xl hover:scale-105 transition"
             >
               Start with AiVa
             </Link>

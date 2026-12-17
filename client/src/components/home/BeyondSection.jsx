@@ -54,13 +54,13 @@ const BeyondSection = () => {
     setCurrent((prev) => (prev === 0 ? villages.length - 1 : prev - 1));
 
   return (
-    <section className="py-24 bg-[#F5F2EC] overflow-hidden">
+    <section className="py-24 bg-cream overflow-hidden">
       {/* Heading */}
       <div className="text-center mb-16">
         <p className="uppercase tracking-widest text-sm text-gray-500">
           Hidden Villages of Himachal
         </p>
-        <h2 className="text-4xl md:text-6xl font-bold text-[#1F3D34] mt-4">
+        <h2 className="text-4xl md:text-6xl font-bold text-brand mt-4">
           BEYOND THE OBVIOUS
         </h2>
       </div>
@@ -145,7 +145,7 @@ const BeyondSection = () => {
             aria-label={`Go to village ${index + 1}`}
             onClick={() => setCurrent(index)}
             className={`h-2 rounded-full transition-all duration-300 ${
-              index === current ? "w-8 bg-[#1F3D34]" : "w-3 bg-gray-400"
+              index === current ? "w-8 bg-brand" : "w-3 bg-gray-400"
             }`}
           />
         ))}

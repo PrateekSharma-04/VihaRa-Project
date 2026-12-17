@@ -13,7 +13,7 @@ const socialIcons = {
 
 const Footer = () => {
   return (
-    <footer className="bg-[#F5F2EC] pt-16 pb-10">
+    <footer className="bg-cream pt-16 pb-10">
 
       {/* TOP DIVIDER */}
       <div className="border-t border-gray-300 mb-16"></div>
@@ -46,7 +46,7 @@ const Footer = () => {
               {socialLinks.map((social) => {
                 const Icon = socialIcons[social.icon];
                 const iconClasses =
-                  "w-10 h-10 flex items-center justify-center rounded-full bg-[#1F3D34] text-white";
+                  "w-10 h-10 flex items-center justify-center rounded-full bg-brand text-white";
 
                 // Real account
                 if (social.href) {
@@ -85,7 +85,7 @@ const Footer = () => {
           {/* LINK COLUMNS */}
           {footerColumns.map((column) => (
             <div key={column.title}>
-              <h4 className="text-[#1F3D34] font-semibold mb-6 tracking-wide">
+              <h4 className="text-brand font-semibold mb-6 tracking-wide">
                 {column.title}
               </h4>
 
@@ -93,7 +93,7 @@ const Footer = () => {
                 {column.links.map((link) => (
                   <li key={link.label}>
                     {link.to ? (
-                      <Link to={link.to} className="hover:text-[#1F3D34]">
+                      <Link to={link.to} className="hover:text-brand">
                         {link.label}
                       </Link>
                     ) : (

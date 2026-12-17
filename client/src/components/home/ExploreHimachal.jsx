@@ -23,13 +23,13 @@ export default function ExploreHimachal() {
   const activeDistricts = activeRegion ? activeRegion.districtIds : [];
 
   return (
-    <section className="bg-[#F5F2EC] py-24">
+    <section className="bg-cream py-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-16">
         {/* TOP SECTION */}
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* LEFT TEXT */}
           <div>
-            <h2 className="text-5xl font-serif text-[#1F3D34]">
+            <h2 className="text-5xl font-serif text-brand">
               Explore Hidden Himachal
             </h2>
 
@@ -38,7 +38,7 @@ export default function ExploreHimachal() {
               picturesque trails across Himachal Pradesh.
             </p>
 
-            <p className="mt-6 font-semibold text-[#1F3D34]">
+            <p className="mt-6 font-semibold text-brand">
               Explore 150+ Hidden Places Across 12 Districts
             </p>
 
@@ -51,8 +51,8 @@ export default function ExploreHimachal() {
                   className={`px-6 py-3 rounded-full border transition
                     ${
                       activeRegion && activeRegion.id === region.id
-                        ? "bg-[#1F3D34] text-white"
-                        : "border-[#1F3D34] text-[#1F3D34]"
+                        ? "bg-brand text-white"
+                        : "border-brand text-brand"
                     }`}
                 >
                   {region.name}
@@ -62,7 +62,7 @@ export default function ExploreHimachal() {
           </div>
 
           {/* MAP */}
-          <div className="relative bg-[#DDE3E1] rounded-3xl p-10 shadow-lg">
+          <div className="relative bg-sand rounded-3xl p-10 shadow-lg">
             <img
               src={map}
               alt="Map of Himachal Pradesh districts"
@@ -113,7 +113,7 @@ export default function ExploreHimachal() {
                       />
 
                       <div className="p-4">
-                        <h4 className="text-lg font-semibold text-[#1F3D34]">
+                        <h4 className="text-lg font-semibold text-brand">
                           {d.name}
                         </h4>
 
@@ -121,7 +121,7 @@ export default function ExploreHimachal() {
 
                         <Link
                           to={`/himachal/${d.id}`}
-                          className="mt-3 inline-block bg-[#1F3D34] text-white px-4 py-2 rounded-full text-sm"
+                          className="mt-3 inline-block bg-brand text-white px-4 py-2 rounded-full text-sm"
                         >
                           Explore →
                         </Link>
@@ -150,7 +150,7 @@ export default function ExploreHimachal() {
               />
 
               <div>
-                <h3 className="text-2xl sm:text-3xl font-serif text-[#1F3D34]">
+                <h3 className="text-2xl sm:text-3xl font-serif text-brand">
                   Not sure where to start?
                 </h3>
 
@@ -164,7 +164,7 @@ export default function ExploreHimachal() {
             <div className="flex justify-center lg:justify-end">
               <Link
                 to="/aiva/chat"
-                className="bg-[#1F3D34] text-white px-8 py-4 rounded-full hover:bg-[#2f5f52] transition"
+                className="bg-brand text-white px-8 py-4 rounded-full hover:bg-brand-dark transition"
               >
                 Discover with AiVa →
               </Link>

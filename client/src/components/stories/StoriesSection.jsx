@@ -6,7 +6,7 @@ const StoriesSection = () => {
   const { data: stories } = useServiceData(getStories);
 
   return (
-    <section className="bg-[#F5F2EC] py-24">
+    <section className="bg-cream py-24">
 
       <div className="max-w-[1280px] mx-auto px-6">
 

@@ -29,12 +29,12 @@ export default function AiVaWorks() {
   ];
 
   return (
-    <section className="bg-[#F5F2EC] py-28">
+    <section className="bg-cream py-28">
 
       <div className="max-w-7xl mx-auto px-6 lg:px-16">
 
         {/* Heading */}
-        <h2 className="text-center text-5xl font-serif text-[#1F3D34] mb-16">
+        <h2 className="text-center text-5xl font-serif text-brand mb-16">
           How AiVa Travels With You
         </h2>
 
@@ -44,16 +44,16 @@ export default function AiVaWorks() {
           {features.map((item, index) => (
             <div
               key={index}
-              className="bg-[#E9E5DE] rounded-2xl p-8 shadow-sm"
+              className="bg-sand rounded-2xl p-8 shadow-sm"
             >
               
               {/* Icon Box */}
-              <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-white shadow-sm text-[#1F3D34] mb-6">
+              <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-white shadow-sm text-brand mb-6">
                 {item.icon}
               </div>
 
               {/* Title */}
-              <h3 className="text-xl font-semibold text-[#1F3D34] mb-3">
+              <h3 className="text-xl font-semibold text-brand mb-3">
                 {item.title}
               </h3>
 
