@@ -15,6 +15,7 @@ export const travelInfo = [
           "Ambulance: 108",
           "Tourist helpline: 1363",
         ],
+        verified: "Verified: HPSDMA, Ministry of Tourism, Dec 2026",
       },
       {
         id: "weather-best-time",

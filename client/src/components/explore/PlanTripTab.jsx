@@ -42,6 +42,9 @@ const PlanTripTab = () => {
                         {item.details.map((detail) => (
                           <li key={detail}>{detail}</li>
                         ))}
+                        {item.verified && (
+                          <li className="pt-2 text-xs font-medium text-brand">{item.verified}</li>
+                        )}
                       </ul>
                     )}
                   </li>
