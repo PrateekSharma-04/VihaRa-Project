@@ -9,6 +9,7 @@ const StoriesSection = () => {
     <section className="bg-cream py-24">
 
       <div className="max-w-[1280px] mx-auto px-6">
+        <h2 className="sr-only">All stories</h2>
 
         {/* Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

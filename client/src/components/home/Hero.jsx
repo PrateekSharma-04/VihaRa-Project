@@ -44,8 +44,10 @@ const Hero = () => {
   const [current, setCurrent] = useState(0);
   const totalSlides = slides.length;
 
-  // Auto Slide
+  // Auto Slide (off when the visitor prefers reduced motion)
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     const interval = setInterval(() => {
       setCurrent((prev) => (prev === totalSlides - 1 ? 0 : prev + 1));
     }, 5000);
@@ -69,7 +71,12 @@ const Hero = () => {
         style={{ transform: `translateX(-${current * 100}%)` }}
       >
         {slides.map((slide, index) => (
-          <div key={index} className="min-w-full h-full relative">
+          <div
+            key={index}
+            className="min-w-full h-full relative"
+            aria-hidden={index !== current}
+            inert={index !== current}
+          >
             {/* Background Image */}
             <img
               src={slide.image}
@@ -87,9 +94,15 @@ const Hero = () => {
             {/* Content */}
             <div className="relative z-10 h-full flex items-center px-6 md:px-16 xl:px-24 text-white">
               <div className="max-w-2xl">
-                <h1 className="text-4xl md:text-6xl xl:text-7xl font-bold leading-tight">
-                  {slide.title}
-                </h1>
+                {index === current ? (
+                  <h1 className="text-4xl md:text-6xl xl:text-7xl font-bold leading-tight">
+                    {slide.title}
+                  </h1>
+                ) : (
+                  <p className="text-4xl md:text-6xl xl:text-7xl font-bold leading-tight">
+                    {slide.title}
+                  </p>
+                )}
                 <p className="mt-6 text-lg md:text-xl opacity-90">
                   {slide.description}
                 </p>
@@ -111,7 +124,9 @@ const Hero = () => {
         {slides.map((_, index) => (
           <button
             key={index}
+            type="button"
             aria-label={`Go to slide ${index + 1}`}
+            aria-current={current === index}
             onClick={() => setCurrent(index)}
             className={`h-2 rounded-full transition-all duration-300 ${
               current === index ? "w-8 bg-white" : "w-3 bg-white/50"
@@ -123,6 +138,7 @@ const Hero = () => {
       {/* Arrow Controls (Bottom Right) */}
       <div className="absolute bottom-8 right-8 md:right-16 xl:right-24 flex gap-4 z-20">
         <button
+          type="button"
           aria-label="Previous slide"
           onClick={prevSlide}
           className="w-12 h-12 rounded-full border border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-300"
@@ -130,6 +146,7 @@ const Hero = () => {
           <ChevronLeft size={20} />
         </button>
         <button
+          type="button"
           aria-label="Next slide"
           onClick={nextSlide}
           className="w-12 h-12 rounded-full border border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-300"

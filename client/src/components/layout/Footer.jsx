@@ -27,7 +27,7 @@ const Footer = () => {
           <div>
             <img
               src={logo}
-              alt="Vihara Logo"
+              alt="VihaRa"
               width={400}
               height={217}
               loading="lazy"
@@ -85,9 +85,9 @@ const Footer = () => {
           {/* LINK COLUMNS */}
           {footerColumns.map((column) => (
             <div key={column.title}>
-              <h4 className="text-brand font-semibold mb-6 tracking-wide">
+              <h2 className="text-brand font-semibold mb-6 tracking-wide">
                 {column.title}
-              </h4>
+              </h2>
 
               <ul className="space-y-4 text-gray-600">
                 {column.links.map((link) => (

@@ -28,7 +28,7 @@ const InterestsTab = ({ interest, onInterestChange }) => {
               }`}
             >
               {Icon && <Icon size={24} aria-hidden="true" className="mb-4" />}
-              <h3 className="font-serif text-xl">{item.name}</h3>
+              <span className="block font-serif text-xl">{item.name}</span>
               <p className={`mt-2 text-sm ${selected ? "text-white/80" : "text-gray-600"}`}>
                 {item.description}
               </p>

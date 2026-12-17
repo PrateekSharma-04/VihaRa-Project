@@ -53,7 +53,7 @@ const Navbar = () => {
           <Link to="/" aria-label="VihaRa home">
             <img
               src={logo}
-              alt="Vihara Logo"
+              alt="VihaRa"
               width={400}
               height={217}
               className="h-10 md:h-15 w-auto"

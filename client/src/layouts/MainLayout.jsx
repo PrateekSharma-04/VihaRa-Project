@@ -7,9 +7,15 @@ const MainLayout = () => {
   return (
     <>
       <ScrollToTop />
+
+      {/* Skip link */}
+      <a href="#main-content" className="skip-link">
+        Skip to content
+      </a>
+
       <Navbar />
 
-      <main className="min-h-screen">
+      <main id="main-content" tabIndex={-1} className="min-h-screen">
         <Outlet />
       </main>
 

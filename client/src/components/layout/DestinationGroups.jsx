@@ -26,7 +26,7 @@ const DestinationGroups = ({ groups, layout = "columns", showImages = false }) =
           )}
 
           {/* Group title */}
-          <h3 className="font-serif text-lg font-bold text-brand">{group.name}</h3>
+          <p className="font-serif text-lg font-bold text-brand">{group.name}</p>
 
           {group.description && (
             <p className="mt-1 text-sm text-gray-600">{group.description}</p>

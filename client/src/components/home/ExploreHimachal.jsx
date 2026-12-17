@@ -113,9 +113,9 @@ export default function ExploreHimachal() {
                       />
 
                       <div className="p-4">
-                        <h4 className="text-lg font-semibold text-brand">
+                        <h3 className="text-lg font-semibold text-brand">
                           {d.name}
-                        </h4>
+                        </h3>
 
                         <p className="text-sm text-gray-600 mt-1">{d.tagline}</p>
 

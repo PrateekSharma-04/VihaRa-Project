@@ -50,6 +50,8 @@ const Explore = () => {
 
       <section className="bg-cream py-12">
         <Container>
+          <h2 className="sr-only">Find a destination</h2>
+
           <div className="mb-8">
             <ExploreSearch value={query} onChange={handleSearch} />
           </div>
