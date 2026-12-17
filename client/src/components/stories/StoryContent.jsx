@@ -38,7 +38,7 @@ const StoryContent = ({ blocks }) => {
                 className="aspect-video w-full rounded-2xl object-cover"
               />
               {block.caption && (
-                <figcaption className="mt-3 text-center text-sm text-gray-500">
+                <figcaption className="mt-3 text-center text-sm text-gray-600">
                   {block.caption}
                 </figcaption>
               )}

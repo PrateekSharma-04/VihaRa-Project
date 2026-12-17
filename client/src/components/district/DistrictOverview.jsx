@@ -27,7 +27,7 @@ const DistrictOverview = ({ district }) => {
             <dl className="space-y-4 border-t border-sand pt-6">
               {district.quickFacts.map((fact) => (
                 <div key={fact.label}>
-                  <dt className="text-xs uppercase tracking-wide text-gray-500">
+                  <dt className="text-xs uppercase tracking-wide text-gray-600">
                     {fact.label}
                   </dt>
                   <dd className="mt-1 text-brand">{fact.value}</dd>

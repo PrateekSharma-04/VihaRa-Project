@@ -1,7 +1,7 @@
 const AiVaSuggestions = ({ questions, onSelect }) => {
   return (
     <div>
-      <p className="mb-3 text-sm text-gray-500">Try asking:</p>
+      <p className="mb-3 text-sm text-gray-600">Try asking:</p>
       <div className="flex flex-wrap gap-2">
         {questions.map((question) => (
           <button

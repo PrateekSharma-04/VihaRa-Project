@@ -38,7 +38,7 @@ const ExploreTabs = ({ activeTab, onChange }) => {
             className={`-mb-px border-b-2 whitespace-nowrap px-2 pb-4 text-sm font-medium transition-colors sm:text-lg ${
               selected
                 ? "border-brand text-brand"
-                : "border-transparent text-gray-500 hover:text-brand"
+                : "border-transparent text-gray-600 hover:text-brand"
             }`}
           >
             {tab.label}

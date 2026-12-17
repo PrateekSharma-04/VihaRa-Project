@@ -20,7 +20,7 @@ const AiVaChatHeader = ({ name }) => {
           </span>
           <div>
             <h1 className="font-serif text-xl text-brand">{name}</h1>
-            <p className="text-xs text-gray-500">Your Himachal travel companion</p>
+            <p className="text-xs text-gray-600">Your Himachal travel companion</p>
           </div>
         </div>
       </div>

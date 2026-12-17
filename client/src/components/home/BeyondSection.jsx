@@ -57,7 +57,7 @@ const BeyondSection = () => {
     <section className="py-24 bg-cream overflow-hidden">
       {/* Heading */}
       <div className="text-center mb-16">
-        <p className="uppercase tracking-widest text-sm text-gray-500">
+        <p className="uppercase tracking-widest text-sm text-gray-600">
           Hidden Villages of Himachal
         </p>
         <h2 className="text-4xl md:text-6xl font-bold text-brand mt-4">
@@ -142,12 +142,18 @@ const BeyondSection = () => {
         {villages.map((_, index) => (
           <button
             key={index}
+            type="button"
             aria-label={`Go to village ${index + 1}`}
+            aria-current={index === current}
             onClick={() => setCurrent(index)}
-            className={`h-2 rounded-full transition-all duration-300 ${
-              index === current ? "w-8 bg-brand" : "w-3 bg-gray-400"
-            }`}
-          />
+            className="flex h-6 items-center px-0.5"
+          >
+            <span
+              className={`block h-2 rounded-full transition-all duration-300 ${
+                index === current ? "w-8 bg-brand" : "w-3 bg-gray-400"
+              }`}
+            />
+          </button>
         ))}
       </div>
     </section>

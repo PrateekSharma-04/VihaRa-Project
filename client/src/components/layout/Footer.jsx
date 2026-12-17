@@ -111,7 +111,7 @@ const Footer = () => {
 
       {/* BOTTOM DIVIDER */}
       <div className="border-t border-gray-300 mt-16 pt-6">
-        <div className="w-full px-6 md:px-10 lg:px-16 xl:px-24 2xl:px-32 text-center text-gray-500 text-sm">
+        <div className="w-full px-6 md:px-10 lg:px-16 xl:px-24 2xl:px-32 text-center text-gray-600 text-sm">
           © 2026 VihaRa. All rights reserved. Made with care for responsible tourism.
         </div>
       </div>

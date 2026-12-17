@@ -78,7 +78,7 @@ const AiVaChat = () => {
           />
 
           {/* Demo note */}
-          <p className="px-4 pb-2 text-center text-xs text-gray-500">
+          <p className="px-4 pb-2 text-center text-xs text-gray-600">
             {name} is in demo mode. In an emergency, call 112.
           </p>
 
