@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { preload } from "react-dom";
 import { ChevronDown } from "lucide-react";
 import DestinationGroups from "./DestinationGroups";
 import useDestinationGroups from "../../hooks/useDestinationGroups";
+import { preloadWhenIdle } from "../../utils/preloadImages";
 
 const tabs = [
   { id: "regions", label: "Regions" },
@@ -16,9 +16,10 @@ const DestinationsMenu = ({ open, onOpenChange, textColor }) => {
   const { regionGroups, landscapeGroups } = useDestinationGroups();
 
   // Fetch the region pictures before the first open (desktop only)
-  regionGroups.forEach((group) =>
-    preload(group.image, { as: "image", media: "(min-width: 768px)" })
-  );
+  useEffect(() => {
+    if (!window.matchMedia("(min-width: 768px)").matches) return;
+    preloadWhenIdle(regionGroups.map((group) => group.image));
+  });
 
   // Close on click outside
   useEffect(() => {
