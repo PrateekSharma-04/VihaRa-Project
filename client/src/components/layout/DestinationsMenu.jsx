@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { ChevronDown } from "lucide-react";
 import DestinationGroups from "./DestinationGroups";
 import useDestinationGroups from "../../hooks/useDestinationGroups";
@@ -13,6 +14,11 @@ const DestinationsMenu = ({ open, onOpenChange, textColor }) => {
   const wrapperRef = useRef(null);
   const buttonRef = useRef(null);
   const { regionGroups, landscapeGroups } = useDestinationGroups();
+
+  // Fetch the region pictures before the first open (desktop only)
+  regionGroups.forEach((group) =>
+    preload(group.image, { as: "image", media: "(min-width: 768px)" })
+  );
 
   // Close on click outside
   useEffect(() => {

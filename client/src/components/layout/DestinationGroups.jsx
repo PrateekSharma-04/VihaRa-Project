@@ -18,8 +18,7 @@ const DestinationGroups = ({ groups, layout = "columns", showImages = false }) =
                 alt=""
                 width={512}
                 height={488}
-                loading="lazy"
-                decoding="async"
+                loading="eager"
                 className="h-auto w-full object-contain transition-transform duration-300 ease-out hover:scale-105"
               />
             </div>
