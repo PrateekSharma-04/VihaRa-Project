@@ -2,13 +2,43 @@ import { districts } from "../data/districts";
 import { regions, landscapes, mapPositions } from "../data/regions";
 import { interests } from "../data/interests";
 import { travelInfo } from "../data/travelInfo";
+import { imageUrl } from "../utils/imageMap";
+import { loadContent } from "./loadContent";
+
+// Turns image keys from the API into file URLs
+const withImages = (district) => {
+  const result = {
+    ...district,
+    heroImage: imageUrl(district.heroImage),
+    places: district.places.map((place) => ({ ...place, image: imageUrl(place.image) })),
+  };
+
+  if (district.matchedPlaces) {
+    result.matchedPlaces = district.matchedPlaces.map((place) => ({
+      ...place,
+      image: imageUrl(place.image),
+    }));
+  }
+
+  return result;
+};
 
 export const getDistricts = async () => {
-  return districts;
+  return loadContent(
+    "/districts",
+    (list) => list.map(withImages),
+    () => districts
+  );
 };
 
 export const getDistrictById = async (id) => {
-  return districts.find((district) => district.id === id) || null;
+  if (!id) return null;
+
+  return loadContent(
+    `/districts/${encodeURIComponent(id)}`,
+    withImages,
+    () => districts.find((district) => district.id === id) || null
+  );
 };
 
 export const getRegions = async () => {
@@ -24,11 +54,11 @@ export const getMapPositions = async () => {
 };
 
 export const getDistrictsByRegion = async (regionId) => {
-  return districts.filter((district) => district.region === regionId);
+  return (await getDistricts()).filter((district) => district.region === regionId);
 };
 
 export const getDistrictsByLandscape = async (landscapeId) => {
-  return districts.filter((district) => district.landscapes.includes(landscapeId));
+  return (await getDistricts()).filter((district) => district.landscapes.includes(landscapeId));
 };
 
 export const getInterests = async () => {
@@ -39,7 +69,7 @@ export const getDistrictsByInterest = async (interestId) => {
   const interest = interests.find((item) => item.id === interestId);
   if (!interest) return [];
 
-  return districts.filter((district) => interest.districtIds.includes(district.id));
+  return (await getDistricts()).filter((district) => interest.districtIds.includes(district.id));
 };
 
 export const getTravelInfo = async () => {
@@ -47,8 +77,7 @@ export const getTravelInfo = async () => {
 };
 
 // Matches district names, taglines and place names
-export const searchPlaces = async (query) => {
-  const text = (query || "").trim().toLowerCase();
+const searchLocal = (text) => {
   if (!text) return districts;
 
   return districts
@@ -66,4 +95,15 @@ export const searchPlaces = async (query) => {
     })
     .filter((result) => result.districtMatches || result.matchedPlaces.length > 0)
     .map((result) => ({ ...result.district, matchedPlaces: result.matchedPlaces }));
+};
+
+export const searchPlaces = async (query) => {
+  const text = (query || "").trim().toLowerCase();
+  if (!text) return getDistricts();
+
+  return loadContent(
+    `/search?q=${encodeURIComponent(text)}`,
+    (list) => list.map(withImages),
+    () => searchLocal(text)
+  );
 };
