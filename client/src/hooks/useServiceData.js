@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 
 // Calls a service function and returns { data, loading, error }.
 // Arguments must be JSON-friendly (ids, strings, numbers).
+// lastData and lastArgs keep the previous answer while the next one is on its way.
 const useServiceData = (loader, ...args) => {
   const key = JSON.stringify(args);
   const [state, setState] = useState({ key: null, data: null, error: null });
@@ -24,7 +25,13 @@ const useServiceData = (loader, ...args) => {
 
   const loading = state.key !== key;
 
-  return { data: loading ? null : state.data, loading, error: loading ? null : state.error };
+  return {
+    data: loading ? null : state.data,
+    loading,
+    error: loading ? null : state.error,
+    lastData: state.data,
+    lastArgs: state.key === null ? null : JSON.parse(state.key),
+  };
 };
 
 export default useServiceData;

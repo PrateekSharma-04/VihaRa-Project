@@ -1,11 +1,22 @@
 import Button from "../common/Button";
 import DistrictCard from "./DistrictCard";
+import useDebouncedValue from "../../hooks/useDebouncedValue";
 import useServiceData from "../../hooks/useServiceData";
 import { getRegions, searchPlaces } from "../../services/placesService";
 
+const MIN_SEARCH_LENGTH = 2;
+const SEARCH_DELAY_MS = 300;
+
 const DestinationsTab = ({ query, region, onRegionChange, onClearSearch }) => {
   const { data: regions } = useServiceData(getRegions);
-  const { data: results, loading } = useServiceData(searchPlaces, query);
+  const text = query.trim();
+  const term = useDebouncedValue(
+    text.length < MIN_SEARCH_LENGTH ? "" : text,
+    SEARCH_DELAY_MS
+  );
+  // The previous results stay on screen until the new ones arrive
+  const { lastData: results, lastArgs } = useServiceData(searchPlaces, term);
+  const shownTerm = lastArgs?.[0];
 
   const activeRegion = (regions || []).find((item) => item.id === region);
   const districts = (results || []).filter(
@@ -43,11 +54,11 @@ const DestinationsTab = ({ query, region, onRegionChange, onClearSearch }) => {
       </div>
 
       {/* Results */}
-      {!loading && districts.length === 0 ? (
+      {results && districts.length === 0 ? (
         <div className="mt-12 text-center" role="status">
           <p className="font-serif text-2xl text-brand">No places found</p>
           <p className="mt-2 text-gray-600">
-            Nothing matches {query ? `"${query}"` : "this filter"}. Try a district name
+            Nothing matches {shownTerm ? `"${shownTerm}"` : "this filter"}. Try a district name
             such as Kullu or Kinnaur.
           </p>
           <Button variant="secondary" className="mt-6" onClick={onClearSearch}>

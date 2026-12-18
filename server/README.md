@@ -48,7 +48,7 @@ All are `GET`, under `http://localhost:4000/api`.
 - `/places` and `/villages` answer `{ data, page, limit, total }`. `limit` is 20 by default and at most 100.
 - Errors are `{ "error": { "code": "NOT_FOUND", "message": "..." } }`. Unknown or invalid query parameters give 400.
 - While the database is down, everything except `/health` answers 503.
-- Limit: 100 requests per 15 minutes per IP.
+- Limit: 300 requests per 15 minutes per IP. Write routes, when added, also get `writeRateLimit` (20 per 15 minutes).
 
 ## Status words
 
