@@ -7,7 +7,7 @@ export const loadContent = async (path, fromApi, fromLocal) => {
   try {
     return fromApi(await apiGet(path));
   } catch (error) {
-    console.warn(`VihaRa API unavailable, showing local data: ${error.message}`);
+    console.warn(`VihaRa API request failed, showing local data: ${error.message}`);
     return fromLocal();
   }
 };
