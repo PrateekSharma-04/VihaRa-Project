@@ -84,3 +84,17 @@ DNS_SERVERS=1.1.1.1,8.8.8.8
 ```
 
 Leave it unset if connecting already works.
+
+## Known issues
+
+**A test worker sometimes crashes on Windows.** `npm test` fails with `Worker forks emitted error` and `Worker exited unexpectedly with exit code 3221226505` (`0xC0000409`). It names whichever test file was running, and no assertion has failed. Run the tests again: they pass. The cause is not known.
+
+Measured on Node 24.15.0, Vitest 5.1.2 and mongodb-memory-server 12.1.0, 20 runs each:
+
+| Setup | Crashed runs |
+|---|---|
+| Default (`forks` pool) | 1 |
+| One fork shared by all files (`--maxWorkers=1 --no-isolate`) | 6 |
+| One MongoDB started in `globalSetup`, none started by the workers | 2 |
+
+Closing connections was also checked: every test file already disconnects and stops its MongoDB.
