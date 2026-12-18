@@ -1,0 +1,152 @@
+[
+  {
+    "id": "kullu-shawl",
+    "name": "Kullu Shawl",
+    "kind": "Handicraft",
+    "area": "Kullu",
+    "districtId": "kullu",
+    "registryDetail": "GI No. 19 (2004)",
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name and number to recheck",
+    "order": 1
+  },
+  {
+    "id": "kullu-shawl-logo",
+    "name": "Kullu Shawl (logo)",
+    "kind": "Handicraft",
+    "area": "Kullu",
+    "districtId": "kullu",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 2
+  },
+  {
+    "id": "kinnauri-shawl",
+    "name": "Kinnauri Shawl",
+    "kind": "Handicraft",
+    "area": "Kinnaur",
+    "districtId": "kinnaur",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 3
+  },
+  {
+    "id": "chamba-rumal",
+    "name": "Chamba Rumal",
+    "kind": "Handicraft",
+    "area": "Chamba",
+    "districtId": "chamba",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 4
+  },
+  {
+    "id": "chamba-chappal",
+    "name": "Chamba Chappal",
+    "kind": "Handicraft",
+    "area": "Chamba",
+    "districtId": "chamba",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 5
+  },
+  {
+    "id": "kangra-paintings",
+    "name": "Kangra Paintings",
+    "kind": "Handicraft",
+    "area": "Kangra",
+    "districtId": "kangra",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 6
+  },
+  {
+    "id": "lahauli-knitted-socks-and-gloves",
+    "name": "Lahauli Knitted Socks and Gloves",
+    "kind": "Handicraft",
+    "area": "Lahaul",
+    "districtId": "lahaul-spiti",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 7
+  },
+  {
+    "id": "kangra-tea",
+    "name": "Kangra Tea",
+    "kind": "Agricultural",
+    "area": "Kangra",
+    "districtId": "kangra",
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; details to verify",
+    "order": 8
+  },
+  {
+    "id": "himachali-kala-zeera",
+    "name": "Himachali Kala Zeera",
+    "kind": "Agricultural",
+    "area": "Himachal Pradesh",
+    "districtId": null,
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; areas to verify",
+    "order": 9
+  },
+  {
+    "id": "himachali-chulli-oil",
+    "name": "Himachali Chulli Oil",
+    "kind": "Agricultural",
+    "area": "Himachal Pradesh",
+    "districtId": null,
+    "registryDetail": null,
+    "status": "to-verify",
+    "source": {
+      "name": "IP India GI registry",
+      "url": "https://ipindia.gov.in"
+    },
+    "verificationNote": "Name confirmed; areas to verify",
+    "order": 10
+  }
+]

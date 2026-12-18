@@ -1,0 +1,736 @@
+[
+  {
+    "id": "emergency-response-support-system-all-districts",
+    "name": "Emergency Response Support System",
+    "type": "Helpline",
+    "scope": "state",
+    "districtId": null,
+    "phone": "112",
+    "phones": [
+      "112"
+    ],
+    "email": null,
+    "place": null,
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://www.hpsdma.nic.in/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "One number for police, fire, health and disaster help; also takes SMS and the 112 India app",
+    "order": 1
+  },
+  {
+    "id": "police-all-districts",
+    "name": "Police",
+    "type": "Helpline",
+    "scope": "state",
+    "districtId": null,
+    "phone": "100",
+    "phones": [
+      "100"
+    ],
+    "email": null,
+    "place": null,
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://www.hpsdma.nic.in/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 2
+  },
+  {
+    "id": "fire-all-districts",
+    "name": "Fire",
+    "type": "Helpline",
+    "scope": "state",
+    "districtId": null,
+    "phone": "101",
+    "phones": [
+      "101"
+    ],
+    "email": null,
+    "place": null,
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://www.hpsdma.nic.in/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 3
+  },
+  {
+    "id": "ambulance-national-ambulance-service-all-districts",
+    "name": "Ambulance (National Ambulance Service)",
+    "type": "Helpline",
+    "scope": "state",
+    "districtId": null,
+    "phone": "108",
+    "phones": [
+      "108"
+    ],
+    "email": null,
+    "place": null,
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://nhm.hp.gov.in/health-transport"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "NHM lists 248 ambulances on the road under NAS-108",
+    "order": 4
+  },
+  {
+    "id": "state-emergency-operation-centre-all-districts",
+    "name": "State Emergency Operation Centre",
+    "type": "Disaster control room",
+    "scope": "state",
+    "districtId": null,
+    "phone": "1070",
+    "phones": [
+      "1070"
+    ],
+    "email": null,
+    "place": "Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://www.hpsdma.nic.in/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "24x7",
+    "order": 5
+  },
+  {
+    "id": "district-emergency-operation-centres-every-district",
+    "name": "District Emergency Operation Centres",
+    "type": "Disaster control room",
+    "scope": "state",
+    "districtId": null,
+    "phone": "1077",
+    "phones": [
+      "1077"
+    ],
+    "email": null,
+    "place": "District HQs",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://www.hpsdma.nic.in/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Same short number in every district",
+    "order": 6
+  },
+  {
+    "id": "hp-state-disaster-management-authority-shimla",
+    "name": "HP State Disaster Management Authority",
+    "type": "Office",
+    "scope": "state",
+    "districtId": "shimla",
+    "phone": "0177-2880320",
+    "phones": [
+      "0177-2880320"
+    ],
+    "email": "sdma-hp@nic.in",
+    "place": "Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpsdma.nic.in//admnis/admin/showimg.aspx?ID=4031"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Office line, not an emergency number",
+    "order": 7
+  },
+  {
+    "id": "tourist-helpline-ministry-of-tourism-all-india",
+    "name": "Tourist helpline (Ministry of Tourism)",
+    "type": "Helpline",
+    "scope": "national",
+    "districtId": null,
+    "phone": "1363 or 1800-11-1363",
+    "phones": [
+      "1363",
+      "1800-11-1363"
+    ],
+    "email": null,
+    "place": null,
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://tourism.gov.in/sites/default/files/2026-02/Ministry%20of%20Tourism%20has%20set%20up%20a%2024x7%20Multi-Lingual%20Tourist%20Helpline.pdf"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "24x7, 12 languages including 10 foreign languages",
+    "order": 8
+  },
+  {
+    "id": "police-station-chirgaon-shimla",
+    "name": "Police Station Chirgaon",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01781-277397",
+    "phones": [
+      "01781-277397"
+    ],
+    "email": "police.chirgaon-hp@nic.in",
+    "place": "Chirgaon",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 9
+  },
+  {
+    "id": "police-station-chopal-shimla",
+    "name": "Police Station Chopal",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "017823-260023",
+    "phones": [
+      "017823-260023"
+    ],
+    "email": "police.chopal-hp@nic.in",
+    "place": "Chopal",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Number as published (check the area code)",
+    "order": 10
+  },
+  {
+    "id": "police-station-dhalli-shimla",
+    "name": "Police Station Dhalli",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2841377",
+    "phones": [
+      "0177-2841377"
+    ],
+    "email": "police.dhalli-hp@nic.in",
+    "place": "Dhalli, Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 11
+  },
+  {
+    "id": "police-station-east-shimla",
+    "name": "Police Station East",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2620954",
+    "phones": [
+      "0177-2620954"
+    ],
+    "email": "police.chotashimla-hp@nic.in",
+    "place": "Chhota Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 12
+  },
+  {
+    "id": "police-station-fmps-bcs-shimla",
+    "name": "Police Station FMPS, BCS",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2672700",
+    "phones": [
+      "0177-2672700"
+    ],
+    "email": "fmps-shi-hp@nic.in",
+    "place": "BCS, Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 13
+  },
+  {
+    "id": "police-station-jhakri-shimla",
+    "name": "Police Station Jhakri",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01782-275554",
+    "phones": [
+      "01782-275554"
+    ],
+    "email": "police.jhakri-hp@nic.in",
+    "place": "Jhakri",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 14
+  },
+  {
+    "id": "police-station-jubbal-shimla",
+    "name": "Police Station Jubbal",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01781-252010",
+    "phones": [
+      "01781-252010"
+    ],
+    "email": "police.jubbal-hp@nic.in",
+    "place": "Jubbal",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 15
+  },
+  {
+    "id": "police-station-kotkhai-shimla",
+    "name": "Police Station Kotkhai",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01783-255345",
+    "phones": [
+      "01783-255345"
+    ],
+    "email": "police.kotkhai-hp@nic.in",
+    "place": "Kotkhai",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 16
+  },
+  {
+    "id": "police-station-kumarsain-shimla",
+    "name": "Police Station Kumarsain",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01782-240027",
+    "phones": [
+      "01782-240027"
+    ],
+    "email": "police.kumarsain-hp@nic.in",
+    "place": "Kumarsain",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 17
+  },
+  {
+    "id": "police-station-kupvi-shimla",
+    "name": "Police Station Kupvi",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01783-270123",
+    "phones": [
+      "01783-270123"
+    ],
+    "email": "police.kupvi-hp@nic.in",
+    "place": "Kupvi",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 18
+  },
+  {
+    "id": "police-station-nankhari-shimla",
+    "name": "Police Station Nankhari",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01782-225627",
+    "phones": [
+      "01782-225627"
+    ],
+    "email": "police.nankhari@gmail.com",
+    "place": "Nankhari",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 19
+  },
+  {
+    "id": "police-station-nerwa-shimla",
+    "name": "Police Station Nerwa",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01783-264020",
+    "phones": [
+      "01783-264020"
+    ],
+    "email": "police.nerwa-hp@nic.in",
+    "place": "Nerwa",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 20
+  },
+  {
+    "id": "police-station-new-shimla-shimla",
+    "name": "Police Station New Shimla",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2671765",
+    "phones": [
+      "0177-2671765"
+    ],
+    "email": "police.newshimla-hp@nic.in",
+    "place": "Near the bus stand, New Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 21
+  },
+  {
+    "id": "police-station-rampur-shimla",
+    "name": "Police Station Rampur",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01782-233010",
+    "phones": [
+      "01782-233010"
+    ],
+    "email": "police.rampur-hp@nic.in",
+    "place": "Rampur",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 22
+  },
+  {
+    "id": "police-station-rohru-shimla",
+    "name": "Police Station Rohru",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01781-240030",
+    "phones": [
+      "01781-240030"
+    ],
+    "email": "police.rohru-hp@nic.in",
+    "place": "Rohru",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 23
+  },
+  {
+    "id": "police-station-sadar-shimla",
+    "name": "Police Station Sadar",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2652860",
+    "phones": [
+      "0177-2652860"
+    ],
+    "email": "police.shimla-hp@nic.in",
+    "place": "Ganj Bazar, Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 24
+  },
+  {
+    "id": "police-station-sunni-shimla",
+    "name": "Police Station Sunni",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2786623",
+    "phones": [
+      "0177-2786623"
+    ],
+    "email": null,
+    "place": "Sunni",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 25
+  },
+  {
+    "id": "police-station-theog-shimla",
+    "name": "Police Station Theog",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "01783-232805",
+    "phones": [
+      "01783-232805"
+    ],
+    "email": "police.theog-hp@nic.in",
+    "place": "Theog",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 26
+  },
+  {
+    "id": "police-station-west-shimla",
+    "name": "Police Station West",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "0177-2830193",
+    "phones": [
+      "0177-2830193"
+    ],
+    "email": "police.baluganj-hp@nic.in",
+    "place": "Near Boileauganj, Shimla",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 27
+  },
+  {
+    "id": "sub-divisional-police-officer-chopal-shimla",
+    "name": "Sub-Divisional Police Officer, Chopal",
+    "type": "Police office",
+    "scope": "district",
+    "districtId": "shimla",
+    "phone": "8894728011",
+    "phones": [
+      "8894728011"
+    ],
+    "email": null,
+    "place": "Chopal",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpshimla.nic.in/public-utility-category/police-stations/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 28
+  },
+  {
+    "id": "police-station-reckong-peo-district-police-hq-kinnaur",
+    "name": "Police Station Reckong Peo (district police HQ)",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01786-222210",
+    "phones": [
+      "01786-222210"
+    ],
+    "email": "police.reckongpeo-hp@nic.in",
+    "place": "Near the bus stand, Reckong Peo",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/?p=2784"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Same number in the Kinnaur court list",
+    "order": 29
+  },
+  {
+    "id": "superintendent-of-police-kinnaur-kinnaur",
+    "name": "Superintendent of Police, Kinnaur",
+    "type": "Police office",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01786-222270",
+    "phones": [
+      "01786-222270"
+    ],
+    "email": "sp-kin-hp@nic.in",
+    "place": "Reckong Peo",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/?p=2764"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Office line",
+    "order": 30
+  },
+  {
+    "id": "police-station-moorang-kinnaur",
+    "name": "Police Station Moorang",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01785-252524",
+    "phones": [
+      "01785-252524"
+    ],
+    "email": null,
+    "place": "Moorang",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/?p=2784"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 31
+  },
+  {
+    "id": "police-station-pooh-kinnaur",
+    "name": "Police Station Pooh",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01785-232420",
+    "phones": [
+      "01785-232420"
+    ],
+    "email": "police.pooh-hp@nic.in",
+    "place": "Pooh",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/?p=2784"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 32
+  },
+  {
+    "id": "police-station-tapri-kinnaur",
+    "name": "Police Station Tapri",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01786-261230",
+    "phones": [
+      "01786-261230"
+    ],
+    "email": null,
+    "place": "Tapri",
+    "status": "official",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/?p=2784"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": null,
+    "order": 33
+  },
+  {
+    "id": "police-station-sangla-kinnaur",
+    "name": "Police Station Sangla",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": null,
+    "phones": [],
+    "email": "police.sangla-hp@nic.in",
+    "place": "Sangla",
+    "status": "to-verify",
+    "source": {
+      "name": "Official listing",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec03c819904dde95535c60452b16c1c4/uploads/2023/05/2023051535.pdf"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Phone number not found yet",
+    "order": 34
+  },
+  {
+    "id": "police-station-bhawa-nagar-kinnaur",
+    "name": "Police Station Bhawa Nagar",
+    "type": "Police station",
+    "scope": "district",
+    "districtId": "kinnaur",
+    "phone": "01786-223055",
+    "phones": [
+      "01786-223055"
+    ],
+    "email": "police.bhabanagar-hp@nic.in",
+    "place": "Bhabanagar, Nichar",
+    "status": "to-verify",
+    "source": {
+      "name": "Official listing",
+      "url": "https://hpkinnaur.nic.in/about-district/whos-who/"
+    },
+    "lastChecked": "2026-12-12",
+    "notes": "Number listed for the Sub-Divisional SP at this station",
+    "order": 35
+  }
+]

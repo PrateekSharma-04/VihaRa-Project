@@ -1,0 +1,182 @@
+[
+  {
+    "id": "chitkul-best-tourism-villages-competition-1",
+    "villageOrCluster": "Chitkul",
+    "districtId": "kinnaur",
+    "programme": "Best Tourism Villages competition",
+    "runBy": "Ministry of Tourism",
+    "year": 2023,
+    "detail": "Bronze",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Tourism",
+      "url": "https://rural.tourism.gov.in/Chhitkul-Village-Bronze.html"
+    },
+    "order": 1
+  },
+  {
+    "id": "chitkul-vibrant-village-tourism-development-2",
+    "villageOrCluster": "Chitkul",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Village tourism development",
+    "runBy": "Ministry of Tourism",
+    "year": 2024,
+    "detail": "One of five destinations under the Vibrant Village category",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Tourism",
+      "url": "https://tourism.gov.in/sites/default/files/2024-07/PIB2036824.pdf"
+    },
+    "order": 2
+  },
+  {
+    "id": "rakchham-vibrant-village-tourism-development-3",
+    "villageOrCluster": "Rakchham",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Village tourism development",
+    "runBy": "Ministry of Tourism",
+    "year": 2024,
+    "detail": "One of five destinations under the Vibrant Village category; project status in a Rajya Sabha answer of April 2026",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Tourism",
+      "url": "https://tourism.gov.in/sites/default/files/2024-07/PIB2036824.pdf"
+    },
+    "order": 3
+  },
+  {
+    "id": "chitkul-vibrant-villages-programme-4",
+    "villageOrCluster": "Chitkul",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Villages Programme",
+    "runBy": "Ministry of Home Affairs",
+    "year": null,
+    "detail": "Border village development (75 villages in Himachal)",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Home Affairs",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996106/1/AU4360_83PREz.pdf"
+    },
+    "order": 4
+  },
+  {
+    "id": "nako-vibrant-villages-programme-5",
+    "villageOrCluster": "Nako",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Villages Programme",
+    "runBy": "Ministry of Home Affairs",
+    "year": null,
+    "detail": "Border village development (75 villages in Himachal)",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Home Affairs",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996106/1/AU4360_83PREz.pdf"
+    },
+    "order": 5
+  },
+  {
+    "id": "pooh-vibrant-villages-programme-6",
+    "villageOrCluster": "Pooh",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Villages Programme",
+    "runBy": "Ministry of Home Affairs",
+    "year": null,
+    "detail": "Border village development (75 villages in Himachal)",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Home Affairs",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996106/1/AU4360_83PREz.pdf"
+    },
+    "order": 6
+  },
+  {
+    "id": "leo-vibrant-villages-programme-7",
+    "villageOrCluster": "Leo",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Villages Programme",
+    "runBy": "Ministry of Home Affairs",
+    "year": null,
+    "detail": "Border village development (75 villages in Himachal)",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Home Affairs",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996106/1/AU4360_83PREz.pdf"
+    },
+    "order": 7
+  },
+  {
+    "id": "chango-vibrant-villages-programme-8",
+    "villageOrCluster": "Chango",
+    "districtId": "kinnaur",
+    "programme": "Vibrant Villages Programme",
+    "runBy": "Ministry of Home Affairs",
+    "year": null,
+    "detail": "Border village development (75 villages in Himachal)",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Home Affairs",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996106/1/AU4360_83PREz.pdf"
+    },
+    "order": 8
+  },
+  {
+    "id": "moorang-cluster-charang-moorang-rispa-thangi-rurban-mission-cluster-with-tourism-work-9",
+    "villageOrCluster": "Moorang cluster: Charang, Moorang, Rispa, Thangi",
+    "districtId": "kinnaur",
+    "programme": "Rurban Mission cluster with tourism work",
+    "runBy": "Ministry of Rural Development",
+    "year": null,
+    "detail": "Beautification of tourism sites",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Rural Development",
+      "url": "https://tourism.gov.in/sites/default/files/2020-11/usq318%20for%2015092020.pdf"
+    },
+    "order": 9
+  },
+  {
+    "id": "ghanahatti-cluster-baicheri-chaily-ganeog-nehra-ghanahatti-neri-shakrah-totu-majthai-rurba-10",
+    "villageOrCluster": "Ghanahatti cluster: Baicheri, Chaily, Ganeog (Nehra), Ghanahatti, Neri, Shakrah, Totu (Majthai)",
+    "districtId": "shimla",
+    "programme": "Rurban Mission cluster with tourism work",
+    "runBy": "Ministry of Rural Development",
+    "year": null,
+    "detail": "Beautification of tourism sites",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Rural Development",
+      "url": "https://tourism.gov.in/sites/default/files/2020-11/usq318%20for%2015092020.pdf"
+    },
+    "order": 10
+  },
+  {
+    "id": "aut-cluster-aut-jhiri-nagwain-takoli-rurban-mission-cluster-with-tourism-work-11",
+    "villageOrCluster": "Aut cluster: Aut, Jhiri, Nagwain, Takoli",
+    "districtId": "mandi",
+    "programme": "Rurban Mission cluster with tourism work",
+    "runBy": "Ministry of Rural Development",
+    "year": null,
+    "detail": "Agri tourism",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Rural Development",
+      "url": "https://tourism.gov.in/sites/default/files/2020-11/usq318%20for%2015092020.pdf"
+    },
+    "order": 11
+  },
+  {
+    "id": "hinner-cluster-chail-rurban-mission-cluster-with-tourism-work-12",
+    "villageOrCluster": "Hinner cluster: Chail",
+    "districtId": "solan",
+    "programme": "Rurban Mission cluster with tourism work",
+    "runBy": "Ministry of Rural Development",
+    "year": null,
+    "detail": "Tourism activities proposed",
+    "status": "official",
+    "source": {
+      "name": "Ministry of Rural Development",
+      "url": "https://tourism.gov.in/sites/default/files/2020-11/usq318%20for%2015092020.pdf"
+    },
+    "order": 12
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "gobind-sagar",
+    "districtId": "bilaspur",
+    "name": "Gobind Sagar",
+    "description": "A large reservoir with boating and views of the surrounding hills.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "naina-devi",
+    "districtId": "bilaspur",
+    "name": "Naina Devi",
+    "description": "A hilltop temple with wide views over the lake and valleys.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "churah-valley",
+    "districtId": "chamba",
+    "name": "Churah Valley",
+    "description": "Terraced fields and traditional villages with wide mountain views.",
+    "image": "churah-valley",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "khajjiar",
+    "districtId": "chamba",
+    "name": "Khajjiar",
+    "description": "A grassy meadow ringed by deodar forest.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "manimahesh",
+    "districtId": "chamba",
+    "name": "Manimahesh",
+    "description": "A high-altitude lake that is the focus of an annual pilgrimage.",
+    "image": null,
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "sujanpur-tira",
+    "districtId": "hamirpur",
+    "name": "Sujanpur Tira",
+    "description": "A historic town with a large open ground and old temples.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "nadaun",
+    "districtId": "hamirpur",
+    "name": "Nadaun",
+    "description": "A riverside town on the Beas with old palaces and gardens.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "rajgundha",
+    "districtId": "kangra",
+    "name": "Rajgundha Valley",
+    "description": "A quiet valley of meadows and small villages near Bir Billing.",
+    "image": "rajgundha-valley",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "mcleod-ganj",
+    "districtId": "kangra",
+    "name": "McLeod Ganj",
+    "description": "A hill town with monasteries and Tibetan cafes.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "pong-dam",
+    "districtId": "kangra",
+    "name": "Pong Dam wetland",
+    "description": "A reservoir wetland visited by migratory birds in winter.",
+    "image": null,
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "palampur",
+    "districtId": "kangra",
+    "name": "Palampur",
+    "description": "Tea estates with views of the Dhauladhar range.",
+    "image": null,
+    "order": 4,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "kalpa",
+    "districtId": "kinnaur",
+    "name": "Kalpa",
+    "description": "A village facing the Kinner Kailash range, surrounded by orchards.",
+    "image": "kalpa-kinnaur",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "nako",
+    "districtId": "kinnaur",
+    "name": "Nako",
+    "description": "A high village beside a small lake, with old monasteries.",
+    "image": "nako-village",
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "chitkul",
+    "districtId": "kinnaur",
+    "name": "Chitkul",
+    "description": "A remote village in the Baspa valley near the Tibet border region.",
+    "image": null,
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "jibhi",
+    "districtId": "kullu",
+    "name": "Jibhi",
+    "description": "A forest village in the Tirthan area with wooden cottages and waterfalls.",
+    "image": "jibhi-tirthan",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "gada-gushaini",
+    "districtId": "kullu",
+    "name": "Gada Gushaini",
+    "description": "A peaceful Banjar valley village beside forest and river.",
+    "image": "gada-gushaini",
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "malana",
+    "districtId": "kullu",
+    "name": "Malana",
+    "description": "A remote Parvati valley village with its own customs.",
+    "image": "malana-village",
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "komic",
+    "districtId": "lahaul-spiti",
+    "name": "Komic",
+    "description": "A very high village in Spiti with a small monastery.",
+    "image": "komic-village",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "key-monastery",
+    "districtId": "lahaul-spiti",
+    "name": "Key Monastery",
+    "description": "A large hilltop monastery above the Spiti river.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "tabo",
+    "districtId": "lahaul-spiti",
+    "name": "Tabo",
+    "description": "A monastery complex known for its old wall paintings.",
+    "image": null,
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "janjehli",
+    "districtId": "mandi",
+    "name": "Janjehli",
+    "description": "A quiet forest valley with village walks and viewpoints.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "rewalsar",
+    "districtId": "mandi",
+    "name": "Rewalsar",
+    "description": "A lake town sacred to Hindus, Buddhists and Sikhs.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "thanedar",
+    "districtId": "shimla",
+    "name": "Thanedar",
+    "description": "A quiet apple-growing area with heritage homes and mountain views.",
+    "image": "thanedar-valley",
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "kotkhai",
+    "districtId": "shimla",
+    "name": "Kotkhai",
+    "description": "Orchard country with scenic views and traditional village life.",
+    "image": "kotkhai-village",
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "mashobra",
+    "districtId": "shimla",
+    "name": "Mashobra",
+    "description": "A forested ridge village a short drive from Shimla.",
+    "image": null,
+    "order": 3,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "renuka-lake",
+    "districtId": "sirmaur",
+    "name": "Renuka Lake",
+    "description": "The largest natural lake in the state, with a short walking path around it.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "nahan",
+    "districtId": "sirmaur",
+    "name": "Nahan",
+    "description": "A small hill town with old gardens and viewpoints.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "kasauli",
+    "districtId": "solan",
+    "name": "Kasauli",
+    "description": "A small cantonment hill town with pine walks.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "chail",
+    "districtId": "solan",
+    "name": "Chail",
+    "description": "A forested ridge with a royal retreat and cricket ground.",
+    "image": null,
+    "order": 2,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  },
+  {
+    "id": "chintpurni",
+    "districtId": "una",
+    "name": "Chintpurni",
+    "description": "A hilltop temple that draws pilgrims throughout the year.",
+    "image": null,
+    "order": 1,
+    "status": "demo",
+    "source": {
+      "name": "VihaRa demo content",
+      "url": null
+    }
+  }
+]
