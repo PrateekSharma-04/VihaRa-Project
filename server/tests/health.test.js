@@ -16,6 +16,20 @@ describe("health", () => {
     expect(typeof res.body.uptime).toBe("number");
   });
 
+  it("answers while the database is unreachable", async () => {
+    const attempt = connectDb("mongodb://127.0.0.1:1/test").catch((error) => error);
+    const during = await request(app).get("/api/health");
+    expect(during.body.db).toBe("down");
+
+    expect(await attempt).toBeInstanceOf(Error);
+    const after = await request(app).get("/api/health");
+    expect(after.body.db).toBe("down");
+    const data = await request(app).get("/api/districts");
+    expect(data.status).toBe(503);
+    expect(data.body.error.code).toBe("DB_UNAVAILABLE");
+    await disconnectDb();
+  });
+
   it("reports db up when connected", async () => {
     const mongo = await MongoMemoryServer.create();
     try {
