@@ -21,6 +21,16 @@ function Invoke-Az {
     if ($LASTEXITCODE -ne 0) { throw "az $($args[0..2] -join ' ') failed (exit code $LASTEXITCODE)" }
 }
 
+# On Windows, az is az.cmd (a batch file). Windows PowerShell 5.1 passes an argument without spaces
+# unquoted, so cmd.exe would treat & | < > in a secret as operators and cut it off. Wrapping the value
+# in literal double quotes makes cmd.exe read it as one piece, and az receives it without the quotes.
+# PowerShell 7 hands .cmd files the same literal quotes through unchanged.
+function ConvertTo-AzArg([string]$Value) {
+    if ($env:OS -ne "Windows_NT") { return $Value }
+    if ($Value.Contains('"')) { throw "A value passed to az must not contain a double quote." }
+    return '"' + $Value + '"'
+}
+
 # True when an az "show" command finds the resource
 function Test-AzResource {
     $previous = $ErrorActionPreference
@@ -93,14 +103,14 @@ try {
             --environment $EnvName --image $Image `
             --ingress external --target-port $Port `
             --min-replicas 0 --max-replicas 1 --cpu 0.25 --memory 0.5Gi `
-            --secrets "$SecretName=$plain" `
+            --secrets (ConvertTo-AzArg "$SecretName=$plain") `
             --env-vars "NODE_ENV=production" "PORT=$Port" "CLIENT_ORIGINS=$ClientOrigins" "MONGODB_URI=secretref:$SecretName" `
             --only-show-errors --output none
     }
     elseif ($plain) {
         Write-Host "App $AppName already exists. Updating the stored connection string." -ForegroundColor Yellow
         Invoke-Az containerapp secret set --name $AppName --resource-group $ResourceGroup `
-            --secrets "$SecretName=$plain" --only-show-errors --output none
+            --secrets (ConvertTo-AzArg "$SecretName=$plain") --only-show-errors --output none
     }
     else {
         Write-Host "App $AppName already exists. Keeping the stored connection string." -ForegroundColor Yellow
