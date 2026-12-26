@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+data/seed
+tests
+coverage
+*.log
+README.md
+.git
