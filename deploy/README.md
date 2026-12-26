@@ -1,6 +1,6 @@
 # Deploy scripts
 
-PowerShell scripts for running the API on Azure Container Apps. You run them yourself: nothing in this repo deploys on its own. The pictures in the GitHub workflow only build and publish the image. See [docs/deployment.md](../docs/deployment.md) for the whole picture.
+PowerShell scripts for running the API on Azure Container Apps. You run them yourself: nothing in this repo deploys on its own. The GitHub workflow only builds and publishes the image. See [docs/deployment.md](../docs/deployment.md) for the whole picture.
 
 ## Prerequisites
 

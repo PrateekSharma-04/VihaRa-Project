@@ -85,6 +85,10 @@ DNS_SERVERS=1.1.1.1,8.8.8.8
 
 Leave it unset if connecting already works.
 
+## Deployment
+
+The API ships as a container (`Dockerfile`) to Azure Container Apps, with the site on Vercel and the data on Atlas. Steps, variables, costs and rollback are in [docs/deployment.md](../docs/deployment.md). Nothing is deployed yet.
+
 ## Known issues
 
 **A test worker sometimes crashes on Windows.** `npm test` fails with `Worker forks emitted error` and `Worker exited unexpectedly with exit code 3221226505` (`0xC0000409`). It names whichever test file was running, and no assertion has failed. Run the tests again: they pass. The cause is not known.
