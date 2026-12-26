@@ -10,10 +10,14 @@ import { routes } from "./routes/index.js";
 
 export const createApp = ({
   clientOrigins = ["http://localhost:5173"],
+  trustProxy = false,
   logger = pino({ level: "silent" }),
 } = {}) => {
   const app = express();
   app.disable("x-powered-by");
+
+  // Behind the host's ingress, so the rate limit sees each visitor's IP, not the proxy's
+  if (trustProxy) app.set("trust proxy", 1);
 
   app.use(
     pinoHttp({

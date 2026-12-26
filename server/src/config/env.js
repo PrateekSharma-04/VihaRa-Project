@@ -19,10 +19,8 @@ const schema = z.object({
   MONGODB_URI: z
     .string({ error: "is required" })
     .regex(/^mongodb(\+srv)?:\/\//, "must be a MongoDB connection string"),
-  CLIENT_ORIGINS: z
-    .string()
-    .default("http://localhost:5173")
-    .transform(toList),
+  // Web origins allowed to call the API. Local dev origins are added outside production.
+  CLIENT_ORIGINS: z.string().default("").transform(toList),
   // Only needed where Node cannot look up the Atlas address
   DNS_SERVERS: z
     .string()
